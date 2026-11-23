@@ -5,53 +5,52 @@ import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import Link from "next/link";
-import { MapPin, Wine, Church, Palette, Bike, Footprints, TreePine, Grape, Castle, Mountain } from "lucide-react";
+import { MapPin, Wine, Church, Palette, Bike, Footprints, TreePine, Grape, Castle, Mountain, Phone, Info, UtensilsCrossed, ShoppingBasket, Sparkles } from "lucide-react";
 import { SEO } from "@/components/SEO";
 
-const discoveries = [
+const touristOffices = [
   {
-    icon: Wine,
-    title: "Vignoble de Gaillac",
-    description: "À quelques kilomètres, découvrez l'un des plus anciens vignobles de France avec ses caves, domaines et dégustations. L'AOC Gaillac offre une palette de vins remarquables."
+    name: "Office de Tourisme d'Albi",
+    address: "42 Rue Mariès, 81000 Albi",
+    phone: "05 63 36 36 00",
+    website: "albi-tourisme.fr"
   },
   {
-    icon: Church,
-    title: "Albi et sa cathédrale",
-    description: "Ville d'art et d'histoire classée UNESCO, Albi abrite la majestueuse cathédrale Sainte-Cécile et le musée Toulouse-Lautrec. À 20 minutes de Brin de Cocagne."
-  },
-  {
-    icon: Castle,
-    title: "Villages de charme",
-    description: "Cordes-sur-Ciel, Castelnau-de-Montmiral, Puycelsi... Partez à la découverte des bastides et villages perchés qui font la renommée du Tarn."
-  },
-  {
-    icon: Palette,
-    title: "Patrimoine et culture",
-    description: "Musées, galeries d'art, ateliers d'artisans, marchés traditionnels... Le Tarn est un territoire vivant où la culture occitane se perpétue."
+    name: "Office de Tourisme de Gaillac",
+    subtitle: "La Toscane Occitane",
+    address: "Abbaye Saint-Michel, 81600 Gaillac",
+    phone: "0805 400 828",
+    website: "tourisme-vignoble-bastides.com"
   }
 ];
 
-const activities = [
-  {
-    icon: Footprints,
-    title: "Randonnées pédestres",
-    description: "De nombreux sentiers balisés sillonnent la campagne tarnaise. Circuits courts ou grandes randonnées, à pied ou en trail, pour tous les niveaux."
-  },
-  {
-    icon: Bike,
-    title: "Vélo et VTT",
-    description: "Parcours cyclables sur routes tranquilles ou chemins forestiers. Location de vélos possible à Gaillac et Albi. Itinéraires balisés à proximité."
-  },
-  {
-    icon: Grape,
-    title: "Œnotourisme",
-    description: "Visites de caves, dégustations commentées, rencontres avec les vignerons... Plongez dans l'univers des vins de Gaillac et découvrez le terroir local."
-  },
-  {
-    icon: TreePine,
-    title: "Nature et détente",
-    description: "Baignades en rivière, bases de loisirs, parcs naturels... Le Tarn offre de multiples occasions de se ressourcer au grand air."
-  }
+const restaurants = [
+  { name: "Le Bistroquet", city: "Lagrave", distance: "5 min", phone: "05 63 81 52 40", hours: "Ouvert du mardi au dimanche midi" },
+  { name: "La Table de Félix", city: "Lagrave", distance: "5 min", phone: "05 63 81 44 12", hours: "Ouvert du mercredi au dimanche" },
+  { name: "La Javanaise", city: "Aiguelèze", distance: "10 min", phone: "05 63 33 02 65", hours: "Ouvert en saison (mai à sept.) 7j/7" },
+  { name: "Le Pontié", city: "Albi", distance: "15 min", phone: "05 63 54 14 17", hours: "Ouvert 7j/7 service continu" },
+  { name: "Le Clos", city: "Albi", distance: "15 min", phone: "05 63 38 44 26", hours: "Fermé dimanche et lundi" },
+  { name: "L'Alchimy", city: "Albi", distance: "15 min", phone: "05 63 76 18 18", hours: "Ouvert 7j/7" },
+  { name: "L'Épicurien", city: "Albi", distance: "15 min", phone: "05 63 54 92 84", hours: "Fermé dimanche et lundi" },
+  { name: "Le Bruit en Cuisine", city: "Albi", distance: "15 min", phone: "05 63 54 22 47", hours: "Ouvert du mardi au samedi" },
+  { name: "La Forge du Vieil Alby", city: "Albi", distance: "15 min", phone: "05 63 54 34 27", hours: "Fermé dimanche et lundi" },
+  { name: "Le Blackwood", city: "Albi", distance: "15 min", phone: "05 63 45 42 70", hours: "Ouvert du mardi au samedi soir" },
+  { name: "Vigne en Foule", city: "Gaillac", distance: "15 min", phone: "05 63 41 79 08", hours: "Fermé dimanche et lundi" },
+  { name: "Le Morgan Grill", city: "Gaillac", distance: "15 min", phone: "05 63 57 28 30", hours: "Ouvert du mardi au dimanche midi" },
+  { name: "La Verrerie", city: "Gaillac", distance: "15 min", phone: "05 63 57 09 14", hours: "Fermé dimanche et lundi" },
+  { name: "La Table du Sommelier", city: "Gaillac", distance: "15 min", phone: "05 63 57 16 38", hours: "Fermé samedi midi et dimanche" },
+  { name: "Le Jardin des Lys", city: "Puycelsi", distance: "30 min", phone: "05 63 33 29 19", hours: "Ouvert du jeudi au lundi" },
+  { name: "Au Cabanon", city: "Puycelsi", distance: "30 min", phone: "05 63 40 92 64", hours: "Service continu en saison" },
+  { name: "Château de Salettes", city: "Cahuzac-sur-Vère", distance: "25 min", phone: "05 63 33 96 22", hours: "Gastronomique — Ouvert 7j/7 en été" },
+  { name: "Chez Pigassou", city: "Bruniquel", distance: "35 min", phone: "05 63 67 27 06", hours: "Ouvert du mercredi au dimanche" }
+];
+
+const wineDomains = [
+  { name: "Domaine de Laubarel", location: "Gaillac", description: "Vins authentiques et accueil familial à quelques minutes de la propriété" },
+  { name: "Château de Terride", location: "Puycelsi", description: "Propriété historique nichée dans un cadre naturel majestueux" },
+  { name: "Domaine du Moulin Hirissou", location: "Gaillac", description: "Une expression remarquable des terroirs de la rive droite du Tarn" },
+  { name: "Domaine d'Escausses – Château l'Enclos des Roses", location: "Sainte-Croix", description: "Vins d'une grande finesse, réputés pour leur élevage maîtrisé" },
+  { name: "Domaine Rotier", location: "Cadalen", description: "Référence du vignoble gaillacois, pionnier de la culture biologique et biodynamique" }
 ];
 
 export default function LaRegionPage() {
@@ -59,7 +58,7 @@ export default function LaRegionPage() {
     <>
       <SEO 
         title="La Région - Brin de Cocagne"
-        description="Découvrez le Tarn entre Albi et Gaillac : vignobles, villages de charme, patrimoine UNESCO, randonnées et activités nature."
+        description="Découvrez le Tarn entre Albi et Gaillac : vignobles, villages de charme, patrimoine UNESCO, randonnées et gastronomie du terroir."
       />
       <Navigation />
       
@@ -72,7 +71,7 @@ export default function LaRegionPage() {
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Entre Albi et Gaillac, au cœur du Tarn, un territoire riche en patrimoine,
-                vignobles et paysages préservés
+                vignobles d'exception et paysages préservés
               </p>
             </div>
           </div>
@@ -82,12 +81,15 @@ export default function LaRegionPage() {
           <div className="container">
             <div className="max-w-6xl mx-auto">
               <Tabs defaultValue="decouvrir" className="w-full">
-                <TabsList className="grid w-full max-w-md mx-auto grid-cols-2 mb-12">
-                  <TabsTrigger value="decouvrir" className="text-base">
+                <TabsList className="grid w-full max-w-2xl mx-auto grid-cols-3 mb-12">
+                  <TabsTrigger value="decouvrir" className="text-sm md:text-base">
                     Découvrir
                   </TabsTrigger>
-                  <TabsTrigger value="activite" className="text-base">
-                    Activité
+                  <TabsTrigger value="activite" className="text-sm md:text-base">
+                    Activités
+                  </TabsTrigger>
+                  <TabsTrigger value="terroir" className="text-sm md:text-base">
+                    Terroir & Saveurs
                   </TabsTrigger>
                 </TabsList>
 
@@ -96,58 +98,92 @@ export default function LaRegionPage() {
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       Le Tarn est une terre d'histoire et de traditions. Entre vignes séculaires,
                       bastides médiévales et patrimoine UNESCO, chaque village raconte une histoire.
-                      Fénols, où se trouve Brin de Cocagne, est idéalement situé pour rayonner
-                      dans toute la région.
                     </p>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {discoveries.map((item, index) => (
-                      <div 
-                        key={index}
-                        className="bg-muted/20 rounded-lg p-8 space-y-4 hover:bg-muted/30 transition-colors"
-                      >
-                        <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
-                          <item.icon className="h-7 w-7 text-accent" />
+                  <div className="bg-muted/20 rounded-lg p-8 md:p-12 space-y-6">
+                    <div className="flex items-center gap-3 justify-center">
+                      <Info className="h-6 w-6 text-accent" />
+                      <h3 className="font-serif text-2xl font-semibold text-foreground">
+                        Offices de Tourisme
+                      </h3>
+                    </div>
+                    <div className="grid md:grid-cols-2 gap-6">
+                      {touristOffices.map((office, index) => (
+                        <div key={index} className="bg-background rounded-lg p-6 space-y-2 border border-border">
+                          <h4 className="font-serif text-lg font-semibold text-foreground">{office.name}</h4>
+                          {office.subtitle && <p className="text-sm text-muted-foreground italic">{office.subtitle}</p>}
+                          <p className="text-sm text-muted-foreground">{office.address}</p>
+                          <p className="text-sm"><Phone className="h-3 w-3 inline mr-1" /><a href={`tel:${office.phone.replace(/\s/g, '')}`} className="text-accent hover:underline">{office.phone}</a></p>
+                          <p className="text-sm text-muted-foreground">{office.website}</p>
                         </div>
-                        <h3 className="font-serif text-2xl font-semibold text-foreground">
-                          {item.title}
-                        </h3>
-                        <p className="text-muted-foreground leading-relaxed">
-                          {item.description}
-                        </p>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
                   </div>
 
-                  <div className="bg-muted/20 rounded-lg p-8 md:p-12 space-y-6">
-                    <h3 className="font-serif text-2xl md:text-3xl font-semibold text-foreground text-center">
-                      Villages et sites incontournables
-                    </h3>
-                    <div className="grid md:grid-cols-3 gap-6">
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Cordes-sur-Ciel</h4>
-                        <p className="text-sm text-muted-foreground">Cité médiévale perchée, l'un des Plus Beaux Villages de France</p>
+                  <div className="space-y-8">
+                    <div className="text-center">
+                      <h3 className="font-serif text-3xl font-semibold text-foreground mb-2">
+                        Les incontournables entre Albi & Gaillac
+                      </h3>
+                    </div>
+
+                    <div className="bg-accent/5 border border-accent/20 rounded-lg p-8 space-y-4">
+                      <div className="flex items-start gap-4">
+                        <Church className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
+                        <div className="space-y-2">
+                          <h4 className="font-serif text-xl font-semibold text-foreground">La Cité Épiscopale d'Albi</h4>
+                          <p className="text-sm text-muted-foreground italic">Classée au Patrimoine Mondial de l'UNESCO</p>
+                          <ul className="space-y-2 text-sm text-muted-foreground">
+                            <li><strong>Cathédrale Sainte-Cécile :</strong> La plus grande cathédrale de brique au monde, chef-d'œuvre du gothique méridional.</li>
+                            <li><strong>Palais de la Berbie :</strong> Ancien palais des évêques abritant le prestigieux musée Toulouse-Lautrec et ses jardins remarquables surplombant le Tarn.</li>
+                            <li><strong>Pont Vieux & Cloître Saint-Salvi :</strong> Témoins millénaires de l'histoire albigeoise.</li>
+                          </ul>
+                        </div>
                       </div>
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Castelnau-de-Montmiral</h4>
-                        <p className="text-sm text-muted-foreground">Bastide du XIIIe siècle avec sa place à couverts</p>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="flex items-start gap-4">
+                        <Castle className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
+                        <div className="space-y-2">
+                          <h4 className="font-serif text-xl font-semibold text-foreground">Le Circuit des Bastides Albigeoises</h4>
+                          <ul className="space-y-2 text-sm text-muted-foreground">
+                            <li><strong>Cordes-sur-Ciel :</strong> Cité médiévale perchée élue parmi les plus beaux villages de France.</li>
+                            <li><strong>Puycelsi, Castelnau-de-Montmiral & Bruniquel :</strong> Villages fortifiés accrochés à leurs pitons rocheux, dominant la forêt de Grésigne.</li>
+                          </ul>
+                        </div>
                       </div>
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Puycelsi</h4>
-                        <p className="text-sm text-muted-foreground">Village fortifié dominant la forêt de Grésigne</p>
+                    </div>
+
+                    <div className="bg-accent/5 border border-accent/20 rounded-lg p-8 space-y-4">
+                      <div className="flex items-start gap-4">
+                        <Wine className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
+                        <div className="space-y-2">
+                          <h4 className="font-serif text-xl font-semibold text-foreground">Le Vignoble de Gaillac & la Maison des Vins</h4>
+                          <p className="text-sm text-muted-foreground">
+                            <strong>Maison des Vins de Gaillac :</strong> Située dans le cadre exceptionnel de l'Abbaye Saint-Michel (05 63 57 15 40 — vins-gaillac.com). 
+                            Découvrez l'un des plus anciens vignobles de France et ses cépages autochtones (Mauzac, Loin de l'Œil, Braucol, Duras).
+                          </p>
+                        </div>
                       </div>
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Abbaye Saint-Michel</h4>
-                        <p className="text-sm text-muted-foreground">Joyau roman à Gaillac</p>
-                      </div>
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Jardins de la Berbie</h4>
-                        <p className="text-sm text-muted-foreground">Jardins du palais épiscopal à Albi</p>
-                      </div>
-                      <div className="space-y-2">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Lisle-sur-Tarn</h4>
-                        <p className="text-sm text-muted-foreground">Bastide aux maisons à colombages</p>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="flex items-start gap-4">
+                        <Palette className="h-8 w-8 text-accent flex-shrink-0 mt-1" />
+                        <div className="space-y-3">
+                          <h4 className="font-serif text-xl font-semibold text-foreground">Les Musées Culturels & Patrimoniaux</h4>
+                          <ul className="grid md:grid-cols-2 gap-2 text-sm text-muted-foreground">
+                            <li>• Musée Toulouse-Lautrec (Albi)</li>
+                            <li>• Musée Lapérouse (Albi)</li>
+                            <li>• Centre d'Art Le Lait (Albi)</li>
+                            <li>• Musée de la Mode (Albi)</li>
+                            <li>• Musée du Saut du Tarn (Saint-Juéry)</li>
+                            <li>• Musée du Vieil Alby (Albi)</li>
+                            <li>• Musée Raphaël Cordoba (Albi)</li>
+                          </ul>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -157,55 +193,204 @@ export default function LaRegionPage() {
                   <div className="prose prose-lg max-w-none text-center mb-12">
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       Le Tarn se prête à toutes les envies : randonnées dans la campagne vallonnée,
-                      balades à vélo sur les petites routes, découvertes œnologiques dans les domaines
-                      viticoles, ou simplement farniente au bord de la piscine de Brin de Cocagne.
+                      sports nautiques, aventure en pleine nature ou moments de détente absolue.
                     </p>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-8">
-                    {activities.map((item, index) => (
-                      <div 
-                        key={index}
-                        className="bg-muted/20 rounded-lg p-8 space-y-4 hover:bg-muted/30 transition-colors"
-                      >
-                        <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
-                          <item.icon className="h-7 w-7 text-accent" />
-                        </div>
-                        <h3 className="font-serif text-2xl font-semibold text-foreground">
-                          {item.title}
-                        </h3>
-                        <p className="text-muted-foreground leading-relaxed">
-                          {item.description}
-                        </p>
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Sparkles className="h-7 w-7 text-accent" />
                       </div>
-                    ))}
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Golf</h3>
+                      <ul className="space-y-2 text-sm text-muted-foreground">
+                        <li>• Golf d'Aiguelèze à Rivières (9 trous, à 10 min — 05 63 33 08 93)</li>
+                        <li>• Golf d'Albi Lasbordes (18 trous, à 15 min — 05 63 54 98 07)</li>
+                      </ul>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <TreePine className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Nautisme & Rivières</h3>
+                      <ul className="space-y-2 text-sm text-muted-foreground">
+                        <li>• Promenades en gabarre traditionnelle sur le Tarn au départ d'Albi</li>
+                        <li>• Canoë-kayak dans la boucle spectaculaire d'Ambialet (40 min)</li>
+                      </ul>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Mountain className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Aventure & Nature</h3>
+                      <ul className="space-y-2 text-sm text-muted-foreground">
+                        <li>• Parc accrobranche à Cordes-sur-Ciel</li>
+                        <li>• Randonnées et chaos rocheux dans le plateau granitique du Sidobre (50 min)</li>
+                      </ul>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Footprints className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Randonnées Pédestres</h3>
+                      <p className="text-sm text-muted-foreground">
+                        De nombreux sentiers balisés sillonnent le Vignoble gaillacois, les Monts de Lacaune, 
+                        la Vallée du Tarn, le Ségala, la Montagne Noire et le Pays de Cocagne.
+                      </p>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Sparkles className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Sports Mécaniques</h3>
+                      <ul className="space-y-2 text-sm text-muted-foreground">
+                        <li>• Circuit d'Albi</li>
+                        <li>• Piste de Karting du Séquestre</li>
+                      </ul>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Sparkles className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Activités Aériennes</h3>
+                      <p className="text-sm text-muted-foreground">
+                        Vols féeriques en montgolfière au-dessus des bastides avec Atmosph'Air (07 86 45 59 95).
+                      </p>
+                    </div>
+
+                    <div className="bg-muted/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Bike className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Mobilité Douce</h3>
+                      <p className="text-sm text-muted-foreground">
+                        Location de vélos électriques pour parcourir la voie verte et les vignes au départ de Gaillac 
+                        (Stations Bees — 06 70 62 88 36).
+                      </p>
+                    </div>
+
+                    <div className="bg-accent/5 border border-accent/20 rounded-lg p-8 space-y-4">
+                      <div className="w-14 h-14 rounded-full bg-accent/10 flex items-center justify-center">
+                        <Sparkles className="h-7 w-7 text-accent" />
+                      </div>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Bien-être au Brin de Cocagne</h3>
+                      <p className="text-sm text-muted-foreground">
+                        Massages relaxants et séances de réflexologie dispensés directement à la maison d'hôtes 
+                        sur réservation préalable (Virginie – A Corps'Zen / Florence).
+                      </p>
+                    </div>
+                  </div>
+                </TabsContent>
+
+                <TabsContent value="terroir" className="space-y-12">
+                  <div className="prose prose-lg max-w-none text-center mb-12">
+                    <p className="text-muted-foreground leading-relaxed text-lg">
+                      Le Tarn cultive l'art de vivre et la générosité du terroir. 
+                      Découvrez ses marchés authentiques, ses tables d'exception et ses vignerons passionnés.
+                    </p>
+                  </div>
+
+                  <div className="bg-muted/20 rounded-lg p-8 md:p-12 space-y-8">
+                    <div className="flex items-center gap-3 justify-center">
+                      <ShoppingBasket className="h-6 w-6 text-accent" />
+                      <h3 className="font-serif text-2xl font-semibold text-foreground">
+                        Les Marchés Locaux
+                      </h3>
+                    </div>
+                    
+                    <div className="grid md:grid-cols-2 gap-8">
+                      <div className="space-y-4">
+                        <h4 className="font-serif text-xl font-semibold text-foreground">Albi</h4>
+                        <ul className="space-y-3 text-sm text-muted-foreground">
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Samedi 7h–13h :</span>
+                            <span>Grand marché alimentaire, Place Fernand Pelloutier et Marché Couvert</span>
+                          </li>
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Jeudi 16h–20h :</span>
+                            <span>Marché des producteurs locaux, Halle du Castelviel</span>
+                          </li>
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Mardi 16h–20h :</span>
+                            <span>Marché bio, Place Fernand Pelloutier</span>
+                          </li>
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Samedi matin :</span>
+                            <span>Brocante et puces, Halle du Castelviel</span>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div className="space-y-4">
+                        <h4 className="font-serif text-xl font-semibold text-foreground">Gaillac</h4>
+                        <ul className="space-y-3 text-sm text-muted-foreground">
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Vendredi 8h–13h :</span>
+                            <span>Grand marché traditionnel, Places Hautpoul, Griffoul et Libération</span>
+                          </li>
+                          <li className="flex items-start gap-2">
+                            <span className="font-semibold text-foreground min-w-fit">Mardi 16h30–19h :</span>
+                            <span>Marché bio "Noctambio", Place du Griffoul</span>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="space-y-6">
+                    <div className="flex items-center gap-3 justify-center">
+                      <UtensilsCrossed className="h-6 w-6 text-accent" />
+                      <h3 className="font-serif text-2xl font-semibold text-foreground">
+                        Bonnes adresses "Coup de cœur"
+                      </h3>
+                    </div>
+                    <p className="text-center text-sm text-muted-foreground">Restaurants & Bistrots de caractère</p>
+
+                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                      {restaurants.map((resto, index) => (
+                        <div key={index} className="bg-background border border-border rounded-lg p-5 space-y-2 hover:bg-muted/10 transition-colors">
+                          <h4 className="font-serif text-base font-semibold text-foreground">{resto.name}</h4>
+                          <p className="text-xs text-muted-foreground">{resto.city} • {resto.distance}</p>
+                          <p className="text-xs">
+                            <Phone className="h-3 w-3 inline mr-1" />
+                            <a href={`tel:${resto.phone.replace(/\s/g, '')}`} className="text-accent hover:underline">
+                              {resto.phone}
+                            </a>
+                          </p>
+                          <p className="text-xs text-muted-foreground italic">{resto.hours}</p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
 
                   <div className="bg-accent/5 border border-accent/20 rounded-lg p-8 md:p-12 space-y-6">
-                    <h3 className="font-serif text-2xl md:text-3xl font-semibold text-foreground text-center">
-                      Selon les saisons
-                    </h3>
-                    <div className="grid md:grid-cols-2 gap-8">
-                      <div className="space-y-3">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Printemps & Été</h4>
-                        <ul className="space-y-2 text-sm text-muted-foreground">
-                          <li>• Marchés de producteurs (Gaillac, Albi, villages alentours)</li>
-                          <li>• Festivals de musique et spectacles en plein air</li>
-                          <li>• Fête des vins de Gaillac (début août)</li>
-                          <li>• Baignades en rivière et bases de loisirs</li>
-                          <li>• Visites guidées des châteaux et jardins</li>
-                        </ul>
-                      </div>
-                      <div className="space-y-3">
-                        <h4 className="font-serif text-lg font-semibold text-foreground">Automne & Hiver</h4>
-                        <ul className="space-y-2 text-sm text-muted-foreground">
-                          <li>• Vendanges et dégustations de vins primeurs</li>
-                          <li>• Marchés aux truffes (Lisle-sur-Tarn, Castelnau)</li>
-                          <li>• Randonnées dans les forêts aux couleurs d'automne</li>
-                          <li>• Marchés de Noël et événements festifs</li>
-                          <li>• Découverte gastronomique des spécialités d'hiver</li>
-                        </ul>
-                      </div>
+                    <div className="flex items-center gap-3 justify-center">
+                      <Grape className="h-6 w-6 text-accent" />
+                      <h3 className="font-serif text-2xl font-semibold text-foreground">
+                        Domaines viticoles "Coup de cœur"
+                      </h3>
+                    </div>
+                    <p className="text-center text-sm text-muted-foreground">
+                      Découvrez la richesse des cépages locaux en visitant nos domaines partenaires. 
+                      Pensez à vous procurer le <strong>VitiPass</strong> auprès de l'Office de Tourisme de Gaillac 
+                      pour bénéficier d'avantages exclusifs.
+                    </p>
+                    
+                    <div className="space-y-4 mt-8">
+                      {wineDomains.map((domain, index) => (
+                        <div key={index} className="bg-background rounded-lg p-6 border border-border">
+                          <h4 className="font-serif text-lg font-semibold text-foreground mb-2">
+                            {domain.name}
+                          </h4>
+                          <p className="text-sm text-muted-foreground mb-1">{domain.location}</p>
+                          <p className="text-sm text-muted-foreground italic">{domain.description}</p>
+                        </div>
+                      ))}
                     </div>
                   </div>
                 </TabsContent>

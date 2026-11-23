@@ -13,7 +13,7 @@ export function Navigation() {
     { href: "/", label: "Accueil" },
     { href: "/la-maison", label: "La Maison" },
     { href: "/chambres", label: "Les Chambres" },
-    { href: "/region", label: "La Région" },
+    { href: "/la-region", label: "La Région" },
     { href: "/contact", label: "Contact" },
   ];
 

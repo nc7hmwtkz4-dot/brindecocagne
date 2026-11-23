@@ -43,7 +43,7 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/region" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/la-region" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
                   La Région
                 </Link>
               </li>

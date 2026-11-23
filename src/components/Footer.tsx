@@ -14,7 +14,7 @@ export function Footer() {
                 alt="Brin de Cocagne" 
                 width={180}
                 height={60}
-                className="h-14 w-auto bg-background rounded px-2 py-1"
+                className="h-14 w-auto"
               />
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">

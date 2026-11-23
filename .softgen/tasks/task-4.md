@@ -1,6 +1,6 @@
 ---
 title: Page "Les Chambres"
-status: todo
+status: in_progress
 priority: high
 type: feature
 tags: [rooms, catalog]
@@ -10,13 +10,12 @@ tags: [rooms, catalog]
 Cette page est le cœur de la conversion. Elle présente les 5 chambres de manière détaillée, avec leurs spécificités, capacités et tarifs indicatifs (basse/haute saison). 
 
 ## Checklist
-- [ ] Ajouter un texte introductif global sur le confort et le charme des chambres.
-- [ ] Créer la section pour la chambre "Lapérouse" (2 personnes, 1 lit Queen Size, sanitaires privatifs, galerie photos, tarifs, bouton de demande).
-- [ ] Créer la section pour la chambre "Safran" (jusqu'à 3 personnes, 1 lit Queen Size + 1 couchage supplémentaire, sanitaires privatifs, galerie photos, tarifs, bouton).
-- [ ] Créer la section pour la chambre "Toulouse-Lautrec" (2 personnes, 1 lit Queen Size, sanitaires privatifs, galerie photos, tarifs, bouton).
-- [ ] Créer la section pour la chambre "Occitane" (2 personnes, 2 lits simples, sanitaires privatifs, galerie photos, tarifs, bouton).
-- [ ] Créer la section pour la chambre "Barbey d'Aurevilly" (2 personnes, 1 lit Queen Size, sanitaires privatifs, galerie photos, tarifs, bouton).
-- [ ] Ajouter un rappel global sur chaque chambre concernant la taxe de séjour et l'option table d'hôtes à 30 € / couvert.
+- [x] Créer une présentation générale des 5 chambres avec les équipements communs.
+- [x] Créer une sous-section détaillée pour CHAQUE chambre (Lapérouse, Safran, Toulouse-Lautrec, Occitane, Barbey d'Aurevilly).
+- [x] Inclure pour chaque chambre : capacité (pax), configuration des lits, description, équipements et sanitaires privatifs.
+- [x] Afficher les tarifs basse saison / haute saison pour chaque chambre + taxe de séjour + option table d'hôtes (30 € / couvert).
+- [x] Intégrer des placeholders de galerie photos pour chaque chambre (préparés pour les vraies photos).
+- [x] Ajouter un bouton "Réserver cette chambre" ou "Demander un séjour" sur chaque fiche chambre.
 
 ## Acceptance
 - Les 5 chambres sont listées avec leurs capacités exactes et la configuration des lits.

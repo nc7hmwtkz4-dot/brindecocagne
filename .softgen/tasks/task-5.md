@@ -1,6 +1,6 @@
 ---
 title: Page "La Région"
-status: in_progress
+status: done
 priority: medium
 type: feature
 tags: [region, tourism, tabs]

@@ -1,20 +1,21 @@
 ---
 title: Formulaire de contact et Pages légales
-status: todo
+status: in_progress
 priority: high
 type: feature
-tags: [contact, forms, legal]
+tags: [contact, legal, form]
 ---
 
 ## Notes
 Mise en place de la page de contact avec formulaire de demande de séjour (en attendant le widget Amenitiz) et création des pages de contenu textuel statique pour les aspects légaux.
 
 ## Checklist
-- [ ] Créer la page "Contact / Demande de séjour" avec un formulaire (Nom, Email, Téléphone, Dates souhaitées, Nombre de personnes, Choix de chambre, Message).
-- [ ] Ajouter une section FAQ courte sur la page de contact pour répondre aux questions fréquentes.
-- [ ] Créer une page statique "Mentions légales" avec du texte générique (placeholder).
-- [ ] Créer une page statique "Politique de confidentialité" avec du texte générique.
-- [ ] Créer une page statique "Conditions de réservation" (acompte, annulation).
+- [x] Créer une page "Contact / Demande de séjour" avec formulaire de réservation (nom, prénom, email, téléphone, dates, chambre, nombre de personnes, table d'hôtes, message).
+- [x] Afficher les coordonnées de la maison (adresse, email, téléphone à confirmer, horaires d'arrivée/départ).
+- [x] Intégrer une FAQ courte répondant aux questions fréquentes (petit-déjeuner, table d'hôtes, animaux, piscine, parking, annulation).
+- [x] Créer la page "Mentions légales" avec les informations légales obligatoires.
+- [x] Créer la page "Politique de confidentialité" conforme au RGPD.
+- [x] Créer la page "Conditions de réservation" avec les modalités de réservation, tarifs, annulation et règlement intérieur.
 
 ## Acceptance
 - Le formulaire de contact permet de recueillir toutes les informations pour une demande de séjour.

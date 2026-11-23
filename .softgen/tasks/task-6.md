@@ -1,6 +1,6 @@
 ---
 title: Formulaire de contact et Pages légales
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [contact, legal, form]

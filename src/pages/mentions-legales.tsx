@@ -1,6 +1,7 @@
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { SEO } from "@/components/SEO";
+import Link from "next/link";
 
 export default function MentionsLegalesPage() {
   return (
@@ -85,9 +86,9 @@ export default function MentionsLegalesPage() {
                   </p>
                   <p className="text-muted-foreground leading-relaxed mt-4">
                     Pour plus d'informations, consultez notre{" "}
-                    <a href="/politique-confidentialite" className="text-accent hover:underline">
+                    <Link href="/politique-confidentialite" className="text-accent hover:underline">
                       politique de confidentialité
-                    </a>.
+                    </Link>.
                   </p>
                 </div>
 

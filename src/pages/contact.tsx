@@ -15,6 +15,7 @@ import { format } from "date-fns";
 import { fr } from "date-fns/locale";
 import { SEO } from "@/components/SEO";
 import { cn } from "@/lib/utils";
+import Link from "next/link";
 
 export default function ContactPage() {
   const [arriveDate, setArriveDate] = useState<Date>();
@@ -308,9 +309,9 @@ export default function ContactPage() {
 
                     <div className="text-xs text-muted-foreground">
                       * Champs obligatoires. En soumettant ce formulaire, vous acceptez notre{" "}
-                      <a href="/politique-confidentialite" className="underline hover:text-foreground">
+                      <Link href="/politique-confidentialite" className="underline hover:text-foreground">
                         politique de confidentialité
-                      </a>.
+                      </Link>.
                     </div>
 
                     <Button 
@@ -392,9 +393,9 @@ export default function ContactPage() {
                   </h3>
                   <p className="text-sm text-muted-foreground">
                     Consultez nos{" "}
-                    <a href="/conditions-reservation" className="underline hover:text-foreground">
+                    <Link href="/conditions-reservation" className="underline hover:text-foreground">
                       conditions de réservation
-                    </a>{" "}
+                    </Link>{" "}
                     pour plus de détails.
                   </p>
                 </div>

@@ -15,6 +15,7 @@ export function Footer() {
                 width={180}
                 height={60}
                 className="h-14 w-auto"
+                style={{ mixBlendMode: 'multiply' }}
               />
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">

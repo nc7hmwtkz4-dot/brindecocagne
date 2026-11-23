@@ -28,6 +28,7 @@ export function Navigation() {
               width={180}
               height={60}
               className="h-14 w-auto"
+              style={{ mixBlendMode: 'multiply' }}
               priority
             />
           </Link>

@@ -1,6 +1,6 @@
 ---
 title: Page "Les Chambres"
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [rooms, catalog]

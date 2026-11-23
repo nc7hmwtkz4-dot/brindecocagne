@@ -1,6 +1,6 @@
 ---
 title: Enrichissement de la page La Région et correction 404
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [content, region, navigation]

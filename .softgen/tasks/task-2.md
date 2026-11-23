@@ -1,6 +1,6 @@
 ---
 title: Page d'accueil
-status: in_progress
+status: done
 priority: high
 type: feature
 tags:

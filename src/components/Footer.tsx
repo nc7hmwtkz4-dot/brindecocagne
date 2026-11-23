@@ -1,44 +1,25 @@
 import Link from "next/link";
 import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground">
-      <div className="container py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div className="container mx-auto px-4 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="space-y-4">
-            <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 flex items-center justify-center">
-                <svg
-                  viewBox="0 0 100 100"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  className="w-full h-full text-secondary-foreground"
-                >
-                  <path
-                    d="M20 70 Q 20 50, 35 40 L 40 20 L 50 10 L 60 20 L 65 40 Q 80 50, 80 70"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    fill="none"
-                  />
-                  <rect x="40" y="40" width="20" height="30" stroke="currentColor" strokeWidth="2" fill="none" />
-                  <line x1="15" y1="45" x2="20" y2="35" stroke="currentColor" strokeWidth="1.5" />
-                  <line x1="85" y1="45" x2="80" y2="35" stroke="currentColor" strokeWidth="1.5" />
-                  <path d="M 10 70 Q 50 65, 90 70" stroke="currentColor" strokeWidth="1.5" fill="none" />
-                  <path d="M 15 75 Q 50 70, 85 75" stroke="currentColor" strokeWidth="1.5" fill="none" />
-                </svg>
-              </div>
-              <div className="flex flex-col">
-                <span className="font-serif text-base font-semibold tracking-wide uppercase">
-                  Brin de Cocagne
-                </span>
-                <span className="text-xs text-secondary-foreground/80 tracking-widest">
-                  Chambres d'hôtes de charme
-                </span>
-              </div>
-            </div>
+            <Link href="/" className="inline-block hover:opacity-80 transition-opacity">
+              <Image 
+                src="/Logo_Brin_de_Cocagne.jpeg" 
+                alt="Brin de Cocagne" 
+                width={180}
+                height={60}
+                className="h-14 w-auto bg-background rounded px-2 py-1"
+              />
+            </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">
-              Ancienne ferme viticole du XIXe siècle, transformée en maison d'hôtes de charme au cœur du Tarn.
+              Maison d'hôtes de charme dans une ancienne ferme viticole du XIXe siècle, 
+              nichée au cœur du vignoble de Gaillac.
             </p>
           </div>
 

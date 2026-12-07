@@ -2,6 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import Image from "next/image";
 import { Bed, Users, Wifi, Coffee, Tv, Bath, Droplets, Wind, Shield } from "lucide-react";
 import { SEO } from "@/components/SEO";
 
@@ -59,7 +60,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "85 €",
     priceHighSeason: "95 €",
-    images: ["/placeholder-room-5.jpg", "/placeholder-room-5-bath.jpg"]
+    images: ["/Chambre_Barbey_1.jpeg", "/Chambre_Barbey_2.jpeg", "/Chambre_Barbey_3.jpeg"]
   }
 ];
 
@@ -214,25 +215,57 @@ export default function ChambresPage() {
                   </div>
 
                   <div className="space-y-4">
-                    <div className="aspect-[4/3] bg-muted rounded-lg overflow-hidden">
-                      <div className="w-full h-full flex items-center justify-center text-muted-foreground">
-                        <div className="text-center space-y-2">
-                          <Bed className="h-12 w-12 mx-auto opacity-30" />
-                          <p className="text-sm">Galerie photos à venir</p>
-                        </div>
-                      </div>
-                    </div>
-                    <div className="grid grid-cols-2 gap-4">
-                      <div className="aspect-square bg-muted rounded-lg overflow-hidden">
-                        <div className="w-full h-full flex items-center justify-center">
-                          <Bath className="h-8 w-8 text-muted-foreground opacity-30" />
-                        </div>
-                      </div>
-                      <div className="aspect-square bg-muted rounded-lg overflow-hidden">
-                        <div className="w-full h-full flex items-center justify-center">
-                          <Tv className="h-8 w-8 text-muted-foreground opacity-30" />
-                        </div>
-                      </div>
+                    <div className="space-y-4">
+                      {room.images[0].startsWith("/placeholder") ? (
+                        <>
+                          <div className="aspect-[4/3] bg-muted rounded-lg overflow-hidden">
+                            <div className="w-full h-full flex items-center justify-center text-muted-foreground">
+                              <div className="text-center space-y-2">
+                                <Bed className="h-12 w-12 mx-auto opacity-30" />
+                                <p className="text-sm">Galerie photos à venir</p>
+                              </div>
+                            </div>
+                          </div>
+                          <div className="grid grid-cols-2 gap-4">
+                            <div className="aspect-square bg-muted rounded-lg overflow-hidden">
+                              <div className="w-full h-full flex items-center justify-center">
+                                <Bath className="h-8 w-8 text-muted-foreground opacity-30" />
+                              </div>
+                            </div>
+                            <div className="aspect-square bg-muted rounded-lg overflow-hidden">
+                              <div className="w-full h-full flex items-center justify-center">
+                                <Tv className="h-8 w-8 text-muted-foreground opacity-30" />
+                              </div>
+                            </div>
+                          </div>
+                        </>
+                      ) : (
+                        <>
+                          <div className="relative aspect-[4/3] bg-muted rounded-lg overflow-hidden">
+                            <Image
+                              src={room.images[0]}
+                              alt={`Chambre ${room.name} - vue d'ensemble`}
+                              fill
+                              className="object-cover"
+                              sizes="(max-width: 1024px) 100vw, 50vw"
+                              priority={false}
+                            />
+                          </div>
+                          <div className="grid grid-cols-2 gap-4">
+                            {room.images.slice(1, 3).map((img, i) => (
+                              <div key={i} className="relative aspect-square bg-muted rounded-lg overflow-hidden">
+                                <Image
+                                  src={img}
+                                  alt={`Chambre ${room.name} - détail ${i + 1}`}
+                                  fill
+                                  className="object-cover"
+                                  sizes="(max-width: 1024px) 50vw, 25vw"
+                                />
+                              </div>
+                            ))}
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 </div>

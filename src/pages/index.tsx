@@ -11,7 +11,7 @@ export default function HomePage() {
       <SEO 
         title="Brin de Cocagne - Chambres d'hôtes de charme à Fénols (Tarn)"
         description="Maison d'hôtes de charme dans une ancienne ferme viticole du XIXe siècle. 5 chambres, table d'hôtes et piscine entre Albi et Gaillac."
-        image="/generated/hero-domaine.png"
+        image="/photo_3a23141767f89c2b50603039665c13cb.jpg"
       />
       <Navigation />
       
@@ -21,7 +21,7 @@ export default function HomePage() {
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat"
             style={{
-              backgroundImage: "url('/generated/hero-domaine.png')",
+              backgroundImage: "url('/photo_3a23141767f89c2b50603039665c13cb.jpg')",
             }}
           >
             <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 via-secondary/40 to-secondary/80" />

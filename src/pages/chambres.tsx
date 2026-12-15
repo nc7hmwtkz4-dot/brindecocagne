@@ -16,7 +16,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "85 €",
     priceHighSeason: "95 €",
-    images: ["/placeholder-room-1.jpg", "/placeholder-room-1-bath.jpg"]
+    images: ["/IMG_2349.jpeg", "/IMG_2350.jpeg", "/IMG_2352.jpeg", "/IMG_2354.jpeg"]
   },
   {
     id: "safran",
@@ -226,17 +226,18 @@ export default function ChambresPage() {
                               </div>
                             </div>
                           </div>
-                          <div className="grid grid-cols-2 gap-4">
-                            <div className="aspect-square bg-muted rounded-lg overflow-hidden">
-                              <div className="w-full h-full flex items-center justify-center">
-                                <Bath className="h-8 w-8 text-muted-foreground opacity-30" />
+                          <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                            {room.images.slice(1).map((img, i) => (
+                              <div key={i} className="relative aspect-square bg-muted rounded-lg overflow-hidden">
+                                <Image
+                                  src={img}
+                                  alt={`Chambre ${room.name} - détail ${i + 1}`}
+                                  fill
+                                  className="object-cover"
+                                  sizes="(max-width: 1024px) 50vw, 25vw"
+                                />
                               </div>
-                            </div>
-                            <div className="aspect-square bg-muted rounded-lg overflow-hidden">
-                              <div className="w-full h-full flex items-center justify-center">
-                                <Tv className="h-8 w-8 text-muted-foreground opacity-30" />
-                              </div>
-                            </div>
+                            ))}
                           </div>
                         </>
                       ) : (

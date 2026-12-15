@@ -84,7 +84,7 @@ export function Footer() {
             <h3 className="font-serif text-base font-semibold">Suivez-nous</h3>
             <div className="flex gap-4">
               <a
-                href="https://facebook.com"
+                href="https://www.facebook.com/profile.php?id=61597426495880"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors"

@@ -49,7 +49,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "90 € (1 pers.) / 100 € (2 pers.)",
     priceHighSeason: "110 € (1 pers.) / 120 € (2 pers.)",
-    images: ["/placeholder-room-4.jpg", "/placeholder-room-4-bath.jpg"]
+    images: ["/Chambre_Occitane_1.jpeg", "/IMG_2418.jpeg", "/Chambre_Occitane_2.jpeg", "/Chambre_Occitane_3.jpeg"]
   },
   {
     id: "barbey-daurevilly",

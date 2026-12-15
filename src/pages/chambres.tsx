@@ -38,7 +38,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "90 € (1 pers.) / 100 € (2 pers.)",
     priceHighSeason: "110 € (1 pers.) / 120 € (2 pers.)",
-    images: ["/placeholder-room-3.jpg", "/placeholder-room-3-bath.jpg"]
+    images: ["/Chambre_Toulouse_2.jpeg", "/IMG_2420.jpeg", "/IMG_2363.jpeg"]
   },
   {
     id: "occitane",

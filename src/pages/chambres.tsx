@@ -16,7 +16,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "85 €",
     priceHighSeason: "95 €",
-    images: ["/IMG_2349.jpeg", "/IMG_2350.jpeg", "/IMG_2352.jpeg", "/IMG_2354.jpeg"]
+    images: ["/IMG_2349.jpeg", "/IMG_2350.jpeg", "/IMG_2353.jpeg"]
   },
   {
     id: "safran",

@@ -1,6 +1,6 @@
 ---
 title: Mise à jour des tarifs et capacités des chambres
-status: in_progress
+status: done
 priority: high
 type: feature
 tags: [content, pricing, rooms]
@@ -18,12 +18,12 @@ Grille :
 - **Barbey d'Aurevilly** (Max 2 pax) : Basse (90€ 1p / 100€ 2p), Haute (110€ 1p / 120€ 2p)
 
 ## Checklist
-- [ ] Mettre à jour les tarifs et lits/capacité pour Toulouse-Lautrec
-- [ ] Mettre à jour les tarifs et lits/capacité pour Lapérouse
-- [ ] Mettre à jour les tarifs et lits/capacité pour Safran
-- [ ] Mettre à jour les tarifs et lits/capacité pour Occitane
-- [ ] Mettre à jour les tarifs et lits/capacité pour Barbey d'Aurevilly
-- [ ] Vérifier la cohérence sur la page des chambres (`chambres.tsx`) et la page d'accueil (`index.tsx`) si les prix y figurent.
+- [x] Mettre à jour les tarifs et lits/capacité pour Toulouse-Lautrec
+- [x] Mettre à jour les tarifs et lits/capacité pour Lapérouse
+- [x] Mettre à jour les tarifs et lits/capacité pour Safran
+- [x] Mettre à jour les tarifs et lits/capacité pour Occitane
+- [x] Mettre à jour les tarifs et lits/capacité pour Barbey d'Aurevilly
+- [x] Vérifier la cohérence sur la page des chambres (`chambres.tsx`) et la page d'accueil (`index.tsx`) si les prix y figurent.
 
 ## Acceptance
 - Les tarifs affichés correspondent exactement au tableau fourni.

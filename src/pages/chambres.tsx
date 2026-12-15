@@ -27,7 +27,7 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "100 € (1 pers.) / 110 € (2 pers.) / 120 € (3 pers.)",
     priceHighSeason: "120 € (1 pers.) / 130 € (2 pers.) / 140 € (3 pers.)",
-    images: ["/placeholder-room-2.jpg", "/placeholder-room-2-bath.jpg"]
+    images: ["/Chambre_Safran_1.jpeg", "/IMG_2331.jpeg", "/IMG_2333.jpeg"]
   },
   {
     id: "toulouse-lautrec",

@@ -9,14 +9,14 @@ Créer le site web complet de « Brin de Cocagne », une maison d'hôtes de char
 - **Direction** : Maison d'hôtes de charme, élégance naturelle, ancrage patrimonial tarnais.
 - **Typographie** : `Jost` pour les titres (Titres & Identité), `Lato` pour le corps du texte (paragraphes et descriptions), et `Courier Prime` pour les accents/détails (signatures, coordonnées, dates).
 - **Couleurs** :
-  - `--background`: 45 33% 94% (Crème Lin #F5F2E9)
+  - `--background`: 45 38% 94% (Crème Lin #F5F2E9)
   - `--foreground`: 150 4% 19% (Ardoise Charbon #2F3331)
   - `--primary`: 85 36% 22% (Vert Cyprès #3A4B23 pour titres majeurs, CTA)
   - `--primary-foreground`: 0 0% 100% (Blanc Pur #FFFFFF)
   - `--secondary`: 150 4% 19% (Ardoise Charbon pour pieds de page neutres)
   - `--secondary-foreground`: 0 0% 100% 
   - `--accent`: 44 51% 53% (Ocre Safran #C4A449 pour touches chaleureuses et puces stylistiques)
-  - `--muted`: 96 17% 57% (Sauge du Tarn #8FA382 pour filets séparateurs, encadrés)
+  - `--muted`: 96 15% 57% (Sauge du Tarn #8FA382 pour filets séparateurs, encadrés)
 - **Style & Logos** :
   - Palette web : Conteneurs de chambre en Blanc Pur (#FFFFFF) bordure Sauge, boutons en Vert Cyprès.
   - Logo Navigation : Logo principal carré sans fond `BrindeCocagne_Vert_fondSans_carre.png` sur fond Crème Lin, ou `BrindeCocagne_Blanc_fondSans_carre.png` en superposition sur photo héro.

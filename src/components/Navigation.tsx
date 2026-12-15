@@ -21,14 +21,13 @@ export function Navigation() {
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4">
         <div className="flex h-20 items-center justify-between">
-          <Link href="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
-            <Image 
-              src="/Logo_Brin_de_Cocagne.jpeg" 
-              alt="Brin de Cocagne" 
-              width={180}
-              height={60}
-              className="h-14 w-auto"
-              style={{ mixBlendMode: 'multiply' }}
+          <Link href="/" className="flex items-center hover:opacity-80 transition-opacity">
+            <Image
+              src="/BrindeCocagne_Vert_fondSans_carre.png"
+              alt="Brin de Cocagne - Chambres d'hôtes de charme"
+              width={64}
+              height={64}
+              className="h-14 w-14 object-contain"
               priority
             />
           </Link>

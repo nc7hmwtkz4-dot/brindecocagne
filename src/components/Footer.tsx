@@ -8,17 +8,16 @@ export function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="space-y-4">
-            <Link href="/" className="inline-block hover:opacity-80 transition-opacity">
-              <Image 
-                src="/Logo_Brin_de_Cocagne.jpeg" 
-                alt="Brin de Cocagne" 
-                width={180}
-                height={60}
-                className="h-14 w-auto"
-                style={{ mixBlendMode: 'multiply' }}
+            <Link href="/" className="inline-flex items-center hover:opacity-80 transition-opacity">
+              <Image
+                src="/BrindeCocagne_Blanc_fondSans_carre.png"
+                alt="Brin de Cocagne"
+                width={64}
+                height={64}
+                className="h-14 w-14 object-contain"
               />
             </Link>
-            <p className="text-sm text-secondary-foreground/80 leading-relaxed">
+            <p className="text-sm text-secondary-foreground/80 leading-relaxed font-sans">
               Maison d'hôtes de charme dans une ancienne ferme viticole du XIXe siècle, 
               nichée au cœur du vignoble de Gaillac.
             </p>

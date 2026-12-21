@@ -26,7 +26,6 @@ const touristOffices = [
 
 const restaurants = [
   { name: "Le Bistroquet", city: "Lagrave", distance: "5 min", phone: "05 63 81 52 40", hours: "Ouvert du mardi au dimanche midi" },
-  { name: "La Table de Félix", city: "Lagrave", distance: "5 min", phone: "05 63 81 44 12", hours: "Ouvert du mercredi au dimanche" },
   { name: "La Javanaise", city: "Aiguelèze", distance: "10 min", phone: "05 63 33 02 65", hours: "Ouvert en saison (mai à sept.) 7j/7" },
   { name: "Le Pontié", city: "Albi", distance: "15 min", phone: "05 63 54 14 17", hours: "Ouvert 7j/7 service continu" },
   { name: "Le Clos", city: "Albi", distance: "15 min", phone: "05 63 38 44 26", hours: "Fermé dimanche et lundi" },
@@ -38,7 +37,6 @@ const restaurants = [
   { name: "Vigne en Foule", city: "Gaillac", distance: "15 min", phone: "05 63 41 79 08", hours: "Fermé dimanche et lundi" },
   { name: "Le Morgan Grill", city: "Gaillac", distance: "15 min", phone: "05 63 57 28 30", hours: "Ouvert du mardi au dimanche midi" },
   { name: "La Verrerie", city: "Gaillac", distance: "15 min", phone: "05 63 57 09 14", hours: "Fermé dimanche et lundi" },
-  { name: "La Table du Sommelier", city: "Gaillac", distance: "15 min", phone: "05 63 57 16 38", hours: "Fermé samedi midi et dimanche" },
   { name: "Le Jardin des Lys", city: "Puycelsi", distance: "30 min", phone: "05 63 33 29 19", hours: "Ouvert du jeudi au lundi" },
   { name: "Au Cabanon", city: "Puycelsi", distance: "30 min", phone: "05 63 40 92 64", hours: "Service continu en saison" },
   { name: "Château de Salettes", city: "Cahuzac-sur-Vère", distance: "25 min", phone: "05 63 33 96 22", hours: "Gastronomique — Ouvert 7j/7 en été" },

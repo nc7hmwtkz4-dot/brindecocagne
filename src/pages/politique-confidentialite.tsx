@@ -41,7 +41,7 @@ export default function PolitiqueConfidentialitePage() {
                   <p className="text-muted-foreground leading-relaxed">
                     <strong>Brin de Cocagne</strong><br />
                     Fénols, 81600 Gaillac, France<br />
-                    Email : contact@brindecocagne.com
+                    Email : contact@brindecocagne.fr
                   </p>
                 </div>
 
@@ -73,7 +73,7 @@ export default function PolitiqueConfidentialitePage() {
                     <li>Cette donnée est utilisée exclusivement pour vous envoyer une notification d'ouverture du site</li>
                     <li>Elle n'est jamais transmise à des tiers ni utilisée à des fins commerciales</li>
                     <li>Elle est conservée jusqu'à l'ouverture officielle du site, puis supprimée dans un délai de 6 mois sauf si vous devenez client</li>
-                    <li>Vous pouvez demander sa suppression à tout moment en écrivant à contact@brindecocagne.com</li>
+                    <li>Vous pouvez demander sa suppression à tout moment en écrivant à contact@brindecocagne.fr</li>
                   </ul>
                 </div>
 
@@ -136,7 +136,7 @@ export default function PolitiqueConfidentialitePage() {
                     <li><strong>Droit à la portabilité :</strong> récupérer vos données dans un format structuré</li>
                   </ul>
                   <p className="text-muted-foreground leading-relaxed mt-4">
-                    Pour exercer vos droits, contactez-nous à : contact@brindecocagne.com
+                    Pour exercer vos droits, contactez-nous à : contact@brindecocagne.fr
                   </p>
                 </div>
 

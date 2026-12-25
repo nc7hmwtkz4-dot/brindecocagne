@@ -73,8 +73,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 flex-shrink-0" />
-                <a href="mailto:contact@brindecocagne.com" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
-                  contact@brindecocagne.com
+                <a href="mailto:contact@brindecocagne.fr" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                  contact@brindecocagne.fr
                 </a>
               </li>
             </ul>

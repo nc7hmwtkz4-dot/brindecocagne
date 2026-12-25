@@ -37,7 +37,7 @@ export default function MentionsLegalesPage() {
                     France
                   </p>
                   <p className="text-muted-foreground mt-4">
-                    Email : contact@brindecocagne.com<br />
+                    Email : contact@brindecocagne.fr<br />
                     Téléphone : [À compléter]
                   </p>
                 </div>
@@ -82,7 +82,7 @@ export default function MentionsLegalesPage() {
                   </p>
                   <p className="text-muted-foreground leading-relaxed mt-4">
                     Pour exercer ce droit, veuillez nous contacter à l'adresse : 
-                    contact@brindecocagne.com
+                    contact@brindecocagne.fr
                   </p>
                   <p className="text-muted-foreground leading-relaxed mt-4">
                     Pour plus d'informations, consultez notre{" "}

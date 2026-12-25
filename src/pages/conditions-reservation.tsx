@@ -187,7 +187,7 @@ export default function ConditionsReservationPage() {
                   <p className="text-sm text-foreground">
                     <strong>Contact :</strong><br />
                     Pour toute question concernant ces conditions, contactez-nous à : 
-                    contact@brindecocagne.com
+                    contact@brindecocagne.fr
                   </p>
                 </div>
               </div>

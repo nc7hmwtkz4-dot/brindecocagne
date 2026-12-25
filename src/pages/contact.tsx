@@ -93,7 +93,7 @@ export default function ContactPage() {
                       <div>
                         <h3 className="font-serif text-lg font-semibold text-foreground mb-1">Email</h3>
                         <p className="text-muted-foreground">
-                          contact@brindecocagne.com
+                          contact@brindecocagne.fr
                         </p>
                       </div>
                     </div>

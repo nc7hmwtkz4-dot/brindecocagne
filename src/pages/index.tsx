@@ -2,6 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import Image from "next/image";
 import { Home, Bed, UtensilsCrossed, Waves, ArrowRight } from "lucide-react";
 import { SEO } from "@/components/SEO";
 
@@ -18,14 +19,15 @@ export default function HomePage() {
       <main>
         {/* Hero Section */}
         <section className="relative h-screen min-h-[700px] flex items-center justify-center overflow-hidden">
-          <div 
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-            style={{
-              backgroundImage: "url('/photo_3a23141767f89c2b50603039665c13cb.jpg')",
-            }}
-          >
-            <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 via-secondary/40 to-secondary/80" />
-          </div>
+          <Image
+            src="/photo_3a23141767f89c2b50603039665c13cb.jpg"
+            alt="Façade en pierre de la maison d'hôtes Brin de Cocagne au coucher du soleil"
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-secondary/60 via-secondary/40 to-secondary/80" />
           
           <div className="relative container text-center space-y-8 px-4 z-10">
             <div className="space-y-4 animate-in fade-in slide-in-from-bottom-4 duration-1000">
@@ -101,7 +103,15 @@ export default function HomePage() {
               </div>
               
               <div className="relative">
-                <div className="aspect-[4/3] rounded-lg bg-muted" />
+                <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
+                  <Image
+                    src="/generated/hero-domaine.png"
+                    alt="Vue aérienne du domaine Brin de Cocagne : bâtisse en pierre du XIXe siècle, piscine et vignobles environnants"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
+                </div>
                 <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/10 rounded-lg -z-10" />
                 <div className="absolute -top-6 -left-6 w-24 h-24 bg-accent/5 rounded-lg -z-10" />
               </div>

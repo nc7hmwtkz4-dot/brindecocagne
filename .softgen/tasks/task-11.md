@@ -1,6 +1,6 @@
 ---
 title: Sitemap dynamique & Robots.txt
-status: in_progress
+status: done
 priority: high
 type: chore
 tags:

@@ -21,7 +21,7 @@ export function Navigation() {
     <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4">
         <div className="flex h-20 items-center justify-between">
-          <Link href="/" className="flex items-center hover:opacity-80 transition-opacity">
+          <Link href="/" className="flex items-center hover:opacity-80 transition-opacity duration-300">
             <Image
               src="/BrindeCocagne_Vert_fondSans_carre.png"
               alt="Brin de Cocagne - Chambres d'hôtes de charme"
@@ -37,7 +37,7 @@ export function Navigation() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors"
+                className="relative text-sm font-medium text-foreground/80 hover:text-foreground transition-colors duration-300 after:absolute after:left-0 after:-bottom-1 after:h-px after:w-full after:origin-left after:scale-x-0 after:bg-accent after:transition-transform after:duration-300 after:ease-out hover:after:scale-x-100"
               >
                 {link.label}
               </Link>
@@ -68,7 +68,7 @@ export function Navigation() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors py-2"
+                className="text-sm font-medium text-foreground/80 hover:text-foreground transition-colors duration-300 py-2"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 {link.label}

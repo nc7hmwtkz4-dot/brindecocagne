@@ -8,7 +8,7 @@ export function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="space-y-4">
-            <Link href="/" className="inline-flex items-center hover:opacity-80 transition-opacity">
+            <Link href="/" className="inline-flex items-center hover:opacity-80 transition-opacity duration-300">
               <Image
                 src="/BrindeCocagne_Blanc_fondSans_carre.png"
                 alt="Brin de Cocagne"
@@ -28,27 +28,27 @@ export function Footer() {
             <h3 className="font-serif text-base font-semibold">Navigation</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   Accueil
                 </Link>
               </li>
               <li>
-                <Link href="/la-maison" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/la-maison" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   La Maison
                 </Link>
               </li>
               <li>
-                <Link href="/chambres" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/chambres" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   Les Chambres
                 </Link>
               </li>
               <li>
-                <Link href="/la-region" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/la-region" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   La Région
                 </Link>
               </li>
               <li>
-                <Link href="/contact" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <Link href="/contact" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   Contact
                 </Link>
               </li>
@@ -68,13 +68,13 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 flex-shrink-0" />
-                <a href="tel:+33563554218" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <a href="tel:+33563554218" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   +33 5 63 55 42 18
                 </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 flex-shrink-0" />
-                <a href="mailto:contact@brindecocagne.fr" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                <a href="mailto:contact@brindecocagne.fr" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                   contact@brindecocagne.fr
                 </a>
               </li>
@@ -88,7 +88,7 @@ export function Footer() {
                 href="https://www.facebook.com/profile.php?id=61597426495880"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors"
+                className="text-secondary-foreground/80 hover:text-secondary-foreground hover:scale-110 transition-all duration-300 inline-block"
                 aria-label="Facebook"
               >
                 <Facebook className="h-5 w-5" />
@@ -97,7 +97,7 @@ export function Footer() {
                 href="https://instagram.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors"
+                className="text-secondary-foreground/80 hover:text-secondary-foreground hover:scale-110 transition-all duration-300 inline-block"
                 aria-label="Instagram"
               >
                 <Instagram className="h-5 w-5" />
@@ -107,17 +107,17 @@ export function Footer() {
               <h4 className="font-serif text-sm font-semibold">Informations légales</h4>
               <ul className="space-y-1 text-xs">
                 <li>
-                  <Link href="/mentions-legales" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                  <Link href="/mentions-legales" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                     Mentions légales
                   </Link>
                 </li>
                 <li>
-                  <Link href="/confidentialite" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                  <Link href="/confidentialite" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                     Politique de confidentialité
                   </Link>
                 </li>
                 <li>
-                  <Link href="/conditions" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                  <Link href="/conditions" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors duration-300">
                     Conditions de réservation
                   </Link>
                 </li>

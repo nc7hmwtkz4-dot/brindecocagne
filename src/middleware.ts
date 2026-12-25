@@ -1,9 +1,16 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const PUBLIC_PATHS =
-...
-.has("cocagne_preview_access");
+const PUBLIC_PATHS = ["/coming-soon", "/politique-confidentialite", "/mentions-legales"];
+
+export function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+
+  if (PUBLIC_PATHS.some((path) => pathname.startsWith(path))) {
+    return NextResponse.next();
+  }
+
+  const previewCookie = request.cookies.get("cocagne_preview_access");
   const hasValidAccess = previewCookie?.value === process.env.PREVIEW_SECRET;
 
   if (hasValidAccess) {

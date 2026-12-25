@@ -3,7 +3,7 @@ import type { GetServerSideProps } from "next";
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://brindecocagne.fr";
 
 function generateRobotsTxt(): string {
-  const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
+  const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING !== "false";
 
   if (!allowIndexing) {
     return `User-agent: *

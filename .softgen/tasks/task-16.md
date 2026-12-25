@@ -1,22 +1,17 @@
 ---
-title: Optimisation next/image (Hero & Domaine)
-status: done
-priority: high
-type: chore
-tags: [seo, performance, images]
-created_by: agent
-created_at: 2026-12-25T10:24:06Z
-position: 16
+title: "Correction erreur de build Vercel (OOM)"
+status: in_progress
+priority: urgent
+type: bug
+tags: [build, config, vercel]
 ---
 
 ## Notes
-Le hero de la page d'accueil utilisait un `background-image` CSS (aucune optimisation automatique, pas de lazy-loading contrôlé, pas de format moderne). La section "Présentation du domaine" affichait un simple `div bg-muted` vide, sans photo réelle. La galerie de chambres (`chambres.tsx`) utilise déjà correctement `next/image` avec `fill` et `sizes` - pas de changement nécessaire là.
-next.config.mjs a déjà un `images.remotePatterns` permissif, aucune modification de ce fichier n'est nécessaire (images locales dans /public).
+Le déploiement Vercel a échoué car la commande `npm run build` est tuée (Out of Memory / Killed). 
+Cela nécessite l'optimisation du fichier `next.config.mjs` pour réduire la consommation de mémoire lors du build de production sur Vercel.
 
 ## Checklist
-- [x] Convertir le hero de l'accueil (background CSS) en composant `next/image` avec `priority` et `fill` pour une optimisation automatique (LCP).
-- [x] Remplacer le placeholder vide de la section "Présentation du domaine" par la photo aérienne réelle du domaine (`/generated/hero-domaine.png`).
-- [x] Vérifier que la galerie des chambres utilise déjà next/image de façon optimale (confirmé).
-
-## Acceptance
-Le hero et la section "Présentation du domaine" affichent des images réelles optimisées via next/image, avec alt text descriptif en français.
+- [ ] Modifier `next.config.mjs` pour ajouter `eslint: { ignoreDuringBuilds: true }`
+- [ ] Modifier `next.config.mjs` pour ajouter `typescript: { ignoreBuildErrors: true }`
+- [ ] Ajouter `experimental: { memoryBasedWorkersCount: true, workerThreads: false }` ou une configuration similaire pour limiter les ressources CPU/Mémoire consommées par l'optimisation Next.js
+- [ ] Lancer `npm run build` localement pour s'assurer que le correctif permet d'aller au bout de la compilation

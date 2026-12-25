@@ -62,6 +62,22 @@ export default function PolitiqueConfidentialitePage() {
                 </div>
 
                 <div>
+                  <h2 className="font-serif text-2xl font-bold mb-4">Liste d'attente (pré-ouverture)</h2>
+                  <p className="text-muted-foreground leading-relaxed mb-4">
+                    Pendant la phase de construction du site, nous proposons aux visiteurs 
+                    de laisser leur adresse email afin d'être informés de notre ouverture. 
+                    Dans ce cadre :
+                  </p>
+                  <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
+                    <li>Seule votre adresse email est collectée, avec votre consentement explicite</li>
+                    <li>Cette donnée est utilisée exclusivement pour vous envoyer une notification d'ouverture du site</li>
+                    <li>Elle n'est jamais transmise à des tiers ni utilisée à des fins commerciales</li>
+                    <li>Elle est conservée jusqu'à l'ouverture officielle du site, puis supprimée dans un délai de 6 mois sauf si vous devenez client</li>
+                    <li>Vous pouvez demander sa suppression à tout moment en écrivant à contact@brindecocagne.com</li>
+                  </ul>
+                </div>
+
+                <div>
                   <h2 className="font-serif text-2xl font-bold mb-4">Finalité du traitement</h2>
                   <p className="text-muted-foreground leading-relaxed mb-4">
                     Vos données personnelles sont collectées et traitées pour :

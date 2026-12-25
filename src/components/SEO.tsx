@@ -15,7 +15,7 @@ const DEFAULT_DESCRIPTION =
 const DEFAULT_IMAGE = "/og-image.png";
 
 function getRobotsContent() {
-  const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING !== "false";
+  const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === "true";
   return allowIndexing ? "index, follow" : "noindex, nofollow";
 }
 

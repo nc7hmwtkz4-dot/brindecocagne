@@ -18,8 +18,9 @@ export function Footer() {
               />
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed font-sans">
-              Maison d'hôtes de charme dans une ancienne ferme viticole du XIXe siècle, 
-              nichée au cœur du vignoble de Gaillac.
+              Brin de Cocagne vous accueille à Fénols, entre Albi et Gaillac, dans une
+              ancienne ferme viticole du XIXe siècle. Cinq chambres d'hôtes de charme,
+              un parc arboré de 2 hectares et une table d'hôtes au cœur du Pays de Cocagne.
             </p>
           </div>
 
@@ -67,8 +68,8 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 flex-shrink-0" />
-                <a href="tel:+33000000000" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
-                  +33 (0)X XX XX XX XX
+                <a href="tel:+33563554218" className="text-secondary-foreground/80 hover:text-secondary-foreground transition-colors">
+                  +33 5 63 55 42 18
                 </a>
               </li>
               <li className="flex items-center gap-2">

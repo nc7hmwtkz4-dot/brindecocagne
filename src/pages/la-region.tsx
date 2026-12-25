@@ -55,8 +55,8 @@ export default function LaRegionPage() {
   return (
     <>
       <SEO 
-        title="La Région - Brin de Cocagne"
-        description="Découvrez le Tarn entre Albi et Gaillac : vignobles, villages de charme, patrimoine UNESCO, randonnées et gastronomie du terroir."
+        title="Découvrir le Tarn : Albi, Gaillac et le Pays de Cocagne | Brin de Cocagne"
+        description="Explorez le Tarn depuis notre maison d'hôtes à Fénols. Découvrez la Cité Épiscopale d'Albi, le vignoble de Gaillac, les bastides médiévales et la gastronomie locale."
       />
       <Navigation />
       
@@ -64,8 +64,8 @@ export default function LaRegionPage() {
         <section className="py-20 bg-gradient-to-br from-background to-muted/30">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center space-y-6">
-              <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground">
-                La Région
+              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
+                Découvrir le Tarn : Albi, Gaillac et le Pays de Cocagne
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Entre Albi et Gaillac, au cœur du Tarn, un territoire riche en patrimoine,
@@ -91,12 +91,20 @@ export default function LaRegionPage() {
                   </TabsTrigger>
                 </TabsList>
 
-                <TabsContent value="decouvrir" className="space-y-12">
+                <TabsContent value="decouvrir" forceMount className="space-y-12 data-[state=inactive]:hidden">
                   <div className="prose prose-lg max-w-none text-center mb-12">
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       Le Tarn est une terre d'histoire et de traditions. Entre vignes séculaires,
                       bastides médiévales et patrimoine UNESCO, chaque village raconte une histoire.
                     </p>
+                  </div>
+
+                  <div className="rounded-lg overflow-hidden relative h-64 md:h-80 w-full mb-12 shadow-sm">
+                    <img 
+                      src="/generated/region-albi.png" 
+                      alt="Vue panoramique de la Cité Épiscopale d'Albi avec la cathédrale Sainte-Cécile en briques rouges dominant la rivière du Tarn, symbole du patrimoine mondial UNESCO" 
+                      className="w-full h-full object-cover"
+                    />
                   </div>
 
                   <div className="bg-muted/20 rounded-lg p-8 md:p-12 space-y-6">
@@ -187,12 +195,20 @@ export default function LaRegionPage() {
                   </div>
                 </TabsContent>
 
-                <TabsContent value="activite" className="space-y-12">
+                <TabsContent value="activite" forceMount className="space-y-12 data-[state=inactive]:hidden">
                   <div className="prose prose-lg max-w-none text-center mb-12">
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       Le Tarn se prête à toutes les envies : randonnées dans la campagne vallonnée,
                       sports nautiques, aventure en pleine nature ou moments de détente absolue.
                     </p>
+                  </div>
+
+                  <div className="rounded-lg overflow-hidden relative h-64 md:h-80 w-full mb-12 shadow-sm">
+                    <img 
+                      src="/generated/region-nature.png" 
+                      alt="Paysage vallonné du Tarn, idéal pour les randonnées et les activités de plein air au cœur de la campagne occitane" 
+                      className="w-full h-full object-cover"
+                    />
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-6">
@@ -285,12 +301,20 @@ export default function LaRegionPage() {
                   </div>
                 </TabsContent>
 
-                <TabsContent value="terroir" className="space-y-12">
+                <TabsContent value="terroir" forceMount className="space-y-12 data-[state=inactive]:hidden">
                   <div className="prose prose-lg max-w-none text-center mb-12">
                     <p className="text-muted-foreground leading-relaxed text-lg">
                       Le Tarn cultive l'art de vivre et la générosité du terroir. 
                       Découvrez ses marchés authentiques, ses tables d'exception et ses vignerons passionnés.
                     </p>
+                  </div>
+
+                  <div className="rounded-lg overflow-hidden relative h-64 md:h-80 w-full mb-12 shadow-sm">
+                    <img 
+                      src="/generated/region-vignoble.png" 
+                      alt="Vignes verdoyantes du vignoble millénaire de Gaillac, produisant les vins typiques et authentiques du terroir tarnais" 
+                      className="w-full h-full object-cover"
+                    />
                   </div>
 
                   <div className="bg-muted/20 rounded-lg p-8 md:p-12 space-y-8">

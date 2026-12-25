@@ -103,15 +103,7 @@ export default function HomePage() {
               </div>
               
               <div className="relative">
-                <div className="relative aspect-[4/3] rounded-lg overflow-hidden shadow-xl">
-                  <Image
-                    src="/generated/hero-domaine.png"
-                    alt="Vue aérienne du domaine Brin de Cocagne : bâtisse en pierre du XIXe siècle, piscine et vignobles environnants"
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                  />
-                </div>
+                <div className="aspect-[4/3] rounded-lg bg-muted" />
                 <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/10 rounded-lg -z-10" />
                 <div className="absolute -top-6 -left-6 w-24 h-24 bg-accent/5 rounded-lg -z-10" />
               </div>

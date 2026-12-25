@@ -184,7 +184,7 @@ export default function ContactPage() {
                     Remplissez ce formulaire pour nous faire part de votre demande de séjour. 
                     Nous vous répondrons dans les plus brefs délais. Vous pouvez aussi consulter 
                     le détail de nos{" "}
-                    <Link href="/chambres" className="underline text-accent hover:text-foreground">
+                    <Link href="/les-chambres" className="underline text-accent hover:text-foreground">
                       chambres
                     </Link>{" "}
                     avant de nous écrire.

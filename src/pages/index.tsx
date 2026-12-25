@@ -44,7 +44,7 @@ export default function HomePage() {
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
               <Button size="lg" className="bg-background text-foreground hover:bg-background/90 shadow-xl" asChild>
-                <Link href="/chambres">
+                <Link href="/les-chambres">
                   Découvrir nos chambres
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
@@ -144,7 +144,7 @@ export default function HomePage() {
                   </p>
                 </div>
                 <Button variant="ghost" size="sm" className="group" asChild>
-                  <Link href="/chambres">
+                  <Link href="/les-chambres">
                     Voir les chambres
                     <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                   </Link>

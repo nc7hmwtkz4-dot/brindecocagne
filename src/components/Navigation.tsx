@@ -12,7 +12,7 @@ export function Navigation() {
   const navLinks = [
     { href: "/", label: "Accueil" },
     { href: "/la-maison", label: "La Maison" },
-    { href: "/chambres", label: "Les Chambres" },
+    { href: "/les-chambres", label: "Les Chambres" },
     { href: "/la-region", label: "La Région" },
     { href: "/contact", label: "Contact" },
   ];

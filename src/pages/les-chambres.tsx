@@ -16,7 +16,11 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "100 € (1 pers.) / 110 € (2 pers.)",
     priceHighSeason: "120 € (1 pers.) / 130 € (2 pers.)",
-    images: ["/IMG_2349.jpeg", "/IMG_2350.jpeg", "/IMG_2353.jpeg"]
+    images: [
+      { src: "/IMG_2349.jpeg", alt: "Chambre d'hôtes Lapérouse avec un grand lit Queen Size et décoration lumineuse" },
+      { src: "/IMG_2350.jpeg", alt: "Détail de la décoration raffinée de la chambre Lapérouse" },
+      { src: "/IMG_2353.jpeg", alt: "Vue apaisante depuis la chambre Lapérouse" }
+    ]
   },
   {
     id: "safran",
@@ -27,7 +31,11 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "100 € (1 pers.) / 110 € (2 pers.) / 120 € (3 pers.)",
     priceHighSeason: "120 € (1 pers.) / 130 € (2 pers.) / 140 € (3 pers.)",
-    images: ["/Chambre_Safran_1.jpeg", "/IMG_2331.jpeg", "/IMG_2333.jpeg"]
+    images: [
+      { src: "/Chambre_Safran_1.jpeg", alt: "Spacieuse chambre d'hôtes Safran pour 3 personnes avec lit Queen Size et lit simple" },
+      { src: "/IMG_2331.jpeg", alt: "Espace détente chaleureux de la chambre Safran" },
+      { src: "/IMG_2333.jpeg", alt: "Salle de bain privative attenante à la chambre Safran" }
+    ]
   },
   {
     id: "toulouse-lautrec",
@@ -38,7 +46,11 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "90 € (1 pers.) / 100 € (2 pers.)",
     priceHighSeason: "110 € (1 pers.) / 120 € (2 pers.)",
-    images: ["/Chambre_Toulouse_2.jpeg", "/IMG_2420.jpeg", "/IMG_2363.jpeg"]
+    images: [
+      { src: "/Chambre_Toulouse_2.jpeg", alt: "Chambre d'hôtes Toulouse-Lautrec avec lit Queen Size et touches artistiques" },
+      { src: "/IMG_2420.jpeg", alt: "Ambiance bourgeoise de la chambre Toulouse-Lautrec" },
+      { src: "/IMG_2363.jpeg", alt: "Vue dégagée sur le jardin depuis la chambre Toulouse-Lautrec" }
+    ]
   },
   {
     id: "occitane",
@@ -49,7 +61,12 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "90 € (1 pers.) / 100 € (2 pers.)",
     priceHighSeason: "110 € (1 pers.) / 120 € (2 pers.)",
-    images: ["/Chambre_Occitane_1.jpeg", "/IMG_2418.jpeg", "/Chambre_Occitane_2.jpeg", "/Chambre_Occitane_3.jpeg"]
+    images: [
+      { src: "/Chambre_Occitane_1.jpeg", alt: "Chambre d'hôtes Occitane avec deux lits simples séparés" },
+      { src: "/IMG_2418.jpeg", alt: "Ambiance douce et reposante aux couleurs du Sud dans la chambre Occitane" },
+      { src: "/Chambre_Occitane_2.jpeg", alt: "Détail du mobilier de la chambre Occitane" },
+      { src: "/Chambre_Occitane_3.jpeg", alt: "Salle de bain privative de la chambre Occitane" }
+    ]
   },
   {
     id: "barbey-daurevilly",
@@ -60,16 +77,20 @@ const rooms = [
     features: ["Salle de bain privative", "Wifi gratuit", "TV écran plat", "Linge de lit fourni", "Serviettes de toilette", "Sèche-cheveux", "Produits d'accueil"],
     priceLowSeason: "90 € (1 pers.) / 100 € (2 pers.)",
     priceHighSeason: "110 € (1 pers.) / 120 € (2 pers.)",
-    images: ["/Chambre_Barbey_1.jpeg", "/Chambre_Barbey_2.jpeg", "/Chambre_Barbey_3.jpeg"]
+    images: [
+      { src: "/Chambre_Barbey_1.jpeg", alt: "Chambre d'hôtes romantique Barbey d'Aurevilly avec lit Queen Size" },
+      { src: "/Chambre_Barbey_2.jpeg", alt: "Atmosphère intimiste et teintes délicates de la chambre Barbey d'Aurevilly" },
+      { src: "/Chambre_Barbey_3.jpeg", alt: "Vue sur les cyprès du domaine depuis la chambre Barbey" }
+    ]
   }
 ];
 
-export default function ChambresPage() {
+export default function LesChambresPage() {
   return (
     <>
       <SEO 
-        title="Les Chambres - Brin de Cocagne"
-        description="Découvrez nos 5 chambres d'hôtes de charme : Lapérouse, Safran, Toulouse-Lautrec, Occitane et Barbey d'Aurevilly. Chacune avec salle de bain privative."
+        title="Les 5 chambres d'hôtes de Brin de Cocagne | Fénols, Tarn"
+        description="Découvrez nos 5 chambres d'hôtes de charme dans le Tarn (Lapérouse, Safran, Toulouse-Lautrec, Occitane, Barbey d'Aurevilly). Capacité 2 à 3 personnes."
       />
       <Navigation />
       
@@ -78,7 +99,7 @@ export default function ChambresPage() {
           <div className="container">
             <div className="max-w-4xl mx-auto text-center space-y-6">
               <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground">
-                Les Chambres
+                Les 5 chambres d'hôtes de Brin de Cocagne
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Cinq chambres d'hôtes élégantes et confortables, chacune avec son caractère
@@ -148,9 +169,9 @@ export default function ChambresPage() {
                   <div className="space-y-6">
                     <div>
                       <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground mb-3">
-                        {room.name}
+                        Chambre d'hôtes {room.name} <span className="block text-2xl text-muted-foreground mt-2">({room.capacity})</span>
                       </h2>
-                      <div className="flex items-center gap-4 text-muted-foreground">
+                      <div className="flex items-center gap-4 text-muted-foreground mt-4">
                         <div className="flex items-center gap-2">
                           <Users className="h-5 w-5" />
                           <span>{room.capacity}</span>
@@ -216,7 +237,7 @@ export default function ChambresPage() {
 
                   <div className="space-y-4">
                     <div className="space-y-4">
-                      {room.images[0].startsWith("/placeholder") ? (
+                      {room.images[0].src.startsWith("/placeholder") ? (
                         <>
                           <div className="aspect-[4/3] bg-muted rounded-lg overflow-hidden">
                             <div className="w-full h-full flex items-center justify-center text-muted-foreground">
@@ -243,8 +264,8 @@ export default function ChambresPage() {
                         <>
                           <div className="relative aspect-[4/3] bg-muted rounded-lg overflow-hidden">
                             <Image
-                              src={room.images[0]}
-                              alt={`Chambre ${room.name} - vue d'ensemble`}
+                              src={room.images[0].src}
+                              alt={room.images[0].alt}
                               fill
                               className="object-cover"
                               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -255,8 +276,8 @@ export default function ChambresPage() {
                             {room.images.slice(1).map((img, i) => (
                               <div key={i} className="relative aspect-square bg-muted rounded-lg overflow-hidden">
                                 <Image
-                                  src={img}
-                                  alt={`Chambre ${room.name} - détail ${i + 1}`}
+                                  src={img.src}
+                                  alt={img.alt}
                                   fill
                                   className="object-cover"
                                   sizes="(max-width: 1024px) 50vw, 25vw"

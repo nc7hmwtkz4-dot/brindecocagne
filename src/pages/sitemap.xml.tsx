@@ -11,7 +11,7 @@ interface SitemapPage {
 const PAGES: SitemapPage[] = [
   { path: "/", priority: "1.0", changefreq: "weekly" },
   { path: "/la-maison", priority: "0.9", changefreq: "monthly" },
-  { path: "/chambres", priority: "0.9", changefreq: "monthly" },
+  { path: "/les-chambres", priority: "0.9", changefreq: "monthly" },
   { path: "/la-region", priority: "0.8", changefreq: "monthly" },
   { path: "/contact", priority: "0.8", changefreq: "monthly" },
   { path: "/conditions-reservation", priority: "0.3", changefreq: "yearly" },

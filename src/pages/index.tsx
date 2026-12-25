@@ -103,7 +103,15 @@ export default function HomePage() {
               </div>
               
               <div className="relative">
-                <div className="aspect-[4/3] rounded-lg bg-muted" />
+                <div className="aspect-[4/3] rounded-lg overflow-hidden relative z-0">
+                  <Image 
+                    src="/photo_3a23141767f89c2b50603039665c13cb.jpg" 
+                    alt="Piscine extérieure et façade en pierre de la bâtisse du XIXe siècle au domaine Brin de Cocagne"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </div>
                 <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-accent/10 rounded-lg -z-10" />
                 <div className="absolute -top-6 -left-6 w-24 h-24 bg-accent/5 rounded-lg -z-10" />
               </div>

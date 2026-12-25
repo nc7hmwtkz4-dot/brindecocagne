@@ -20,4 +20,4 @@ tags:
 - [x] Contact : S'assurer de la présence d'un unique tag H1 ("Contacter et venir à Brin de Cocagne (Fénols, 81600)").
 - [x] Global : Si des informations de type FAQ (horaires, petit-déjeuner) sont affichées, générer automatiquement un schéma JSON-LD `@type: "FAQPage"` correspondant.
 - [x] Global : Vérifier et renforcer le maillage interne contextuel par le biais de liens cliquables entre les pages, sans casser le design.
----TASK:task-13.md:687---
+---

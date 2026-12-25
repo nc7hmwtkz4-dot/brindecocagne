@@ -16,6 +16,47 @@ import { fr } from "date-fns/locale";
 import { SEO } from "@/components/SEO";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+import Head from "next/head";
+
+const faqItems = [
+  {
+    question: "Le petit-déjeuner est-il inclus ?",
+    answer: "Oui, le petit-déjeuner est inclus dans le tarif de la nuitée et servi entre 8h30 et 10h00.",
+  },
+  {
+    question: "Comment réserver la table d'hôtes ?",
+    answer: "La table d'hôtes (30 € / couvert) doit être réservée 24h à l'avance. Indiquez-le lors de votre demande de séjour.",
+  },
+  {
+    question: "Acceptez-vous les animaux ?",
+    answer: "Merci de nous contacter directement pour toute demande concernant les animaux de compagnie.",
+  },
+  {
+    question: "La piscine est-elle chauffée ?",
+    answer: "Notre piscine 8x4 m est disponible selon la saison. Renseignez-vous lors de votre réservation.",
+  },
+  {
+    question: "Y a-t-il un parking ?",
+    answer: "Oui, un parking gratuit est disponible sur place pour nos hôtes.",
+  },
+  {
+    question: "Quelle est votre politique d'annulation ?",
+    answer: "Consultez nos conditions de réservation sur la page dédiée pour plus de détails.",
+  },
+];
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqItems.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
 
 export default function ContactPage() {
   const [arriveDate, setArriveDate] = useState<Date>();
@@ -31,9 +72,15 @@ export default function ContactPage() {
   return (
     <>
       <SEO 
-        title="Contact & Demande de séjour - Brin de Cocagne"
-        description="Contactez-nous pour réserver votre séjour à Brin de Cocagne ou pour toute demande d'information. Formulaire de demande de réservation en ligne."
+        title="Contact - Brin de Cocagne | Fénols (81600), Tarn"
+        description="Contactez Brin de Cocagne, maison d'hôtes à Fénols (81600) entre Albi et Gaillac. Demande de séjour, coordonnées, horaires et accès dans le Tarn."
       />
+      <Head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      </Head>
       <Navigation />
       
       <main>
@@ -41,10 +88,10 @@ export default function ContactPage() {
           <div className="container">
             <div className="max-w-4xl mx-auto text-center space-y-6">
               <h1 className="font-serif text-5xl md:text-6xl font-bold text-foreground">
-                Contact & Demande de séjour
+                Contacter et venir à Brin de Cocagne (Fénols, 81600)
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
-                Nous serons ravis de vous accueillir à Brin de Cocagne
+                Nous serons ravis de vous accueillir pour votre séjour dans le Tarn
               </p>
             </div>
           </div>
@@ -71,6 +118,9 @@ export default function ContactPage() {
                           81600 Gaillac<br />
                           Tarn, Occitanie
                         </p>
+                        <Link href="/la-region" className="inline-block text-sm text-accent hover:underline mt-2">
+                          Voir le plan d'accès et découvrir la région →
+                        </Link>
                       </div>
                     </div>
 
@@ -132,7 +182,12 @@ export default function ContactPage() {
                   </h2>
                   <p className="text-muted-foreground mb-8">
                     Remplissez ce formulaire pour nous faire part de votre demande de séjour. 
-                    Nous vous répondrons dans les plus brefs délais.
+                    Nous vous répondrons dans les plus brefs délais. Vous pouvez aussi consulter 
+                    le détail de nos{" "}
+                    <Link href="/chambres" className="underline text-accent hover:text-foreground">
+                      chambres
+                    </Link>{" "}
+                    avant de nous écrire.
                   </p>
 
                   {submitted && (

@@ -31,14 +31,14 @@ export default function HomePage() {
           
           <div className="relative container text-center space-y-8 px-4 z-10">
             <div className="space-y-4 animate-in fade-in slide-in-from-bottom-4 duration-1000">
-              <h1 className="font-serif text-6xl md:text-8xl font-bold text-background tracking-tight drop-shadow-lg">
-                Brin de Cocagne
+              <h1 className="font-serif font-bold text-background tracking-tight drop-shadow-lg">
+                <span className="block text-6xl md:text-8xl">Brin de Cocagne</span>
+                <span className="block text-xl md:text-3xl font-light mt-3 tracking-normal">
+                  — Chambres d'hôtes de charme dans le Tarn
+                </span>
               </h1>
-              <p className="text-xl md:text-3xl text-background/95 max-w-3xl mx-auto leading-relaxed font-light drop-shadow-md">
-                Maison d'hôtes de charme dans une ancienne ferme viticole du <span className="font-serif">XIX</span><sup>e</sup> siècle
-              </p>
-              <p className="text-lg md:text-xl text-background/90 max-w-2xl mx-auto drop-shadow-md">
-                Au cœur du Tarn, entre Albi et Gaillac
+              <p className="text-lg md:text-xl text-background/90 max-w-2xl mx-auto drop-shadow-md pt-2">
+                Dans une ancienne ferme viticole du <span className="font-serif">XIX</span><sup>e</sup> siècle, entre Albi et Gaillac
               </p>
             </div>
             

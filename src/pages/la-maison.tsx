@@ -161,36 +161,36 @@ export default function LaMaisonPage() {
           </div>
         </section>
 
-        <section id="table-dhotes" className="py-20 bg-secondary text-secondary-foreground">
+        <section id="table-dhotes" className="py-20 bg-accent/5 border-y border-accent/20">
           <div className="container">
             <div className="max-w-4xl mx-auto space-y-12">
               <div className="text-center space-y-6">
-                <div className="w-16 h-16 mx-auto rounded-full bg-secondary-foreground/10 flex items-center justify-center">
-                  <UtensilsCrossed className="h-9 w-9 text-secondary-foreground" />
+                <div className="w-16 h-16 mx-auto rounded-full bg-accent/10 flex items-center justify-center">
+                  <UtensilsCrossed className="h-9 w-9 text-accent" />
                 </div>
-                <h2 className="font-serif text-4xl md:text-5xl font-bold">
+                <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground">
                   La Table d'Hôtes
                 </h2>
-                <p className="text-xl text-secondary-foreground/80 leading-relaxed">
+                <p className="text-xl text-muted-foreground leading-relaxed">
                   Une expérience culinaire authentique au cœur du terroir tarnais
                 </p>
               </div>
 
-              <div className="bg-secondary-foreground/5 rounded-lg p-8 md:p-12 space-y-8">
+              <div className="bg-background rounded-lg p-8 md:p-12 space-y-8 border border-border shadow-sm">
                 <div className="text-center space-y-4">
                   <div className="inline-block">
-                    <div className="text-5xl md:text-6xl font-serif font-bold text-secondary-foreground">
+                    <div className="text-5xl md:text-6xl font-serif font-bold text-primary">
                       30 €
                     </div>
-                    <div className="text-secondary-foreground/70 text-sm mt-2">par personne</div>
+                    <div className="text-muted-foreground text-sm mt-2">par personne</div>
                   </div>
                 </div>
 
                 <div className="space-y-6">
                   <div className="space-y-3">
-                    <h3 className="font-serif text-xl font-semibold">Notre philosophie</h3>
-                    <p className="text-secondary-foreground/80 leading-relaxed">
-                      Nous proposons un <strong>menu unique</strong> élaboré avec soin à partir de 
+                    <h3 className="font-serif text-xl font-semibold text-foreground">Notre philosophie</h3>
+                    <p className="text-muted-foreground leading-relaxed">
+                      Nous proposons un <strong className="text-foreground">menu unique</strong> élaboré avec soin à partir de 
                       produits locaux et de saison. Notre table célèbre les saveurs du terroir 
                       tarnais et les savoir-faire traditionnels.
                     </p>
@@ -198,8 +198,8 @@ export default function LaMaisonPage() {
 
                   <div className="grid md:grid-cols-2 gap-6 pt-4">
                     <div className="space-y-2">
-                      <h4 className="font-serif font-semibold text-lg">Inclus</h4>
-                      <ul className="space-y-2 text-secondary-foreground/80">
+                      <h4 className="font-serif font-semibold text-lg text-foreground">Inclus</h4>
+                      <ul className="space-y-2 text-muted-foreground">
                         <li className="flex items-start gap-2">
                           <span className="text-accent mt-1">•</span>
                           <span>Menu complet en 4 services</span>
@@ -220,11 +220,11 @@ export default function LaMaisonPage() {
                     </div>
 
                     <div className="space-y-2">
-                      <h4 className="font-serif font-semibold text-lg">Modalités</h4>
-                      <ul className="space-y-2 text-secondary-foreground/80">
+                      <h4 className="font-serif font-semibold text-lg text-foreground">Modalités</h4>
+                      <ul className="space-y-2 text-muted-foreground">
                         <li className="flex items-start gap-2">
                           <span className="text-accent mt-1">•</span>
-                          <span><strong>Réservation obligatoire</strong> 24h à l'avance</span>
+                          <span><strong className="text-foreground">Réservation obligatoire</strong> 24h à l'avance</span>
                         </li>
                         <li className="flex items-start gap-2">
                           <span className="text-accent mt-1">•</span>
@@ -244,13 +244,13 @@ export default function LaMaisonPage() {
                 </div>
 
                 <div className="pt-6 text-center">
-                  <Button size="lg" variant="outline" className="border-secondary-foreground text-secondary-foreground hover:bg-secondary-foreground hover:text-secondary" asChild>
+                  <Button size="lg" asChild>
                     <Link href="/contact">Réserver votre table</Link>
                   </Button>
                 </div>
               </div>
 
-              <div className="text-center text-sm text-secondary-foreground/60 italic">
+              <div className="text-center text-sm text-muted-foreground italic">
                 "La convivialité d'une table d'hôtes alliée à la générosité du terroir tarnais"
               </div>
             </div>

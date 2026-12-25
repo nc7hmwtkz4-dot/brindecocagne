@@ -274,38 +274,38 @@ export default function ChambresPage() {
           </section>
         ))}
 
-        <section className="py-20 bg-secondary text-secondary-foreground">
+        <section className="py-20 bg-muted/20">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <div className="space-y-4">
-                <h2 className="font-serif text-3xl md:text-4xl font-bold">
+                <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground">
                   Informations pratiques
                 </h2>
-                <p className="text-secondary-foreground/80 leading-relaxed">
+                <p className="text-muted-foreground leading-relaxed">
                   Tout ce que vous devez savoir pour préparer votre séjour
                 </p>
               </div>
 
               <div className="grid md:grid-cols-3 gap-6 text-left">
-                <div className="bg-secondary-foreground/5 rounded-lg p-6 space-y-3">
-                  <h3 className="font-serif text-lg font-semibold">Arrivée / Départ</h3>
-                  <p className="text-sm text-secondary-foreground/80">
-                    <strong>Check-in :</strong> à partir de 17h<br />
-                    <strong>Check-out :</strong> avant 11h
+                <div className="bg-background rounded-lg p-6 space-y-3 border border-border">
+                  <h3 className="font-serif text-lg font-semibold text-foreground">Arrivée / Départ</h3>
+                  <p className="text-sm text-muted-foreground">
+                    <strong className="text-foreground">Check-in :</strong> à partir de 17h<br />
+                    <strong className="text-foreground">Check-out :</strong> avant 11h
                   </p>
                 </div>
 
-                <div className="bg-secondary-foreground/5 rounded-lg p-6 space-y-3">
-                  <h3 className="font-serif text-lg font-semibold">Petit-déjeuner</h3>
-                  <p className="text-sm text-secondary-foreground/80">
+                <div className="bg-background rounded-lg p-6 space-y-3 border border-border">
+                  <h3 className="font-serif text-lg font-semibold text-foreground">Petit-déjeuner</h3>
+                  <p className="text-sm text-muted-foreground">
                     Inclus dans le tarif<br />
                     Service de 8h30 à 10h sur la terrasse ou en salle
                   </p>
                 </div>
 
-                <div className="bg-secondary-foreground/5 rounded-lg p-6 space-y-3">
-                  <h3 className="font-serif text-lg font-semibold">Taxe de séjour</h3>
-                  <p className="text-sm text-secondary-foreground/80">
+                <div className="bg-background rounded-lg p-6 space-y-3 border border-border">
+                  <h3 className="font-serif text-lg font-semibold text-foreground">Taxe de séjour</h3>
+                  <p className="text-sm text-muted-foreground">
                     1,10 € par personne et par nuit<br />
                     À régler sur place
                   </p>
@@ -313,7 +313,7 @@ export default function ChambresPage() {
               </div>
 
               <div className="pt-6">
-                <Button size="lg" variant="outline" className="border-secondary-foreground text-secondary-foreground hover:bg-secondary-foreground hover:text-secondary" asChild>
+                <Button size="lg" asChild>
                   <Link href="/contact">Demander un séjour</Link>
                 </Button>
               </div>

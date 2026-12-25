@@ -189,26 +189,23 @@ export default function HomePage() {
         </section>
 
         {/* CTA Région */}
-        <section className="py-24 bg-secondary text-background">
+        <section className="py-24 bg-muted/20">
           <div className="container">
             <div className="max-w-4xl mx-auto text-center space-y-8">
-              <Home className="h-16 w-16 mx-auto text-background/80" />
+              <div className="w-20 h-20 mx-auto rounded-full bg-accent/10 flex items-center justify-center">
+                <Home className="h-10 w-10 text-accent" />
+              </div>
               <div className="space-y-4">
-                <h2 className="font-serif text-4xl md:text-5xl font-bold">
+                <h2 className="font-serif text-4xl md:text-5xl font-bold text-foreground">
                   Explorez le Tarn
                 </h2>
-                <p className="text-lg md:text-xl text-background/90 leading-relaxed max-w-3xl mx-auto">
+                <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-3xl mx-auto">
                   Idéalement situés à Fénols entre Albi et Gaillac, nos chambres d'hôtes
                   vous offrent un point de départ parfait pour explorer le vignoble de Gaillac,
                   la cité épiscopale d'Albi et les trésors du Tarn
                 </p>
               </div>
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-background text-background hover:bg-background hover:text-secondary shadow-lg"
-                asChild
-              >
+              <Button size="lg" className="shadow-lg" asChild>
                 <Link href="/la-region">
                   Explorer la région
                   <ArrowRight className="ml-2 h-4 w-4" />

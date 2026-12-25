@@ -397,28 +397,28 @@ export default function LaRegionPage() {
           </div>
         </section>
 
-        <section className="py-20 bg-secondary text-secondary-foreground">
+        <section className="py-20 bg-muted/20">
           <div className="container">
             <div className="max-w-4xl mx-auto space-y-10">
               <div className="text-center space-y-4">
-                <h2 className="font-serif text-3xl md:text-4xl font-bold">
+                <h2 className="font-serif text-3xl md:text-4xl font-bold text-foreground">
                   Comment venir à Fénols
                 </h2>
-                <p className="text-secondary-foreground/80 leading-relaxed">
+                <p className="text-muted-foreground leading-relaxed">
                   Brin de Cocagne se situe à Fénols (81600), entre Albi et Gaillac
                 </p>
               </div>
 
               <div className="grid md:grid-cols-2 gap-8">
-                <div className="bg-secondary-foreground/5 rounded-lg p-8 space-y-4">
+                <div className="bg-background rounded-lg p-8 space-y-4 border border-border">
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <MapPin className="h-6 w-6 text-accent" />
                     </div>
                     <div className="space-y-2">
-                      <h3 className="font-serif text-xl font-semibold">Adresse</h3>
-                      <p className="text-sm text-secondary-foreground/80">
-                        <strong>Brin de Cocagne</strong><br />
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Adresse</h3>
+                      <p className="text-sm text-muted-foreground">
+                        <strong className="text-foreground">Brin de Cocagne</strong><br />
                         Fénols<br />
                         81600 Gaillac<br />
                         Tarn, Occitanie
@@ -427,35 +427,35 @@ export default function LaRegionPage() {
                   </div>
                 </div>
 
-                <div className="bg-secondary-foreground/5 rounded-lg p-8 space-y-4">
+                <div className="bg-background rounded-lg p-8 space-y-4 border border-border">
                   <div className="flex items-start gap-4">
-                    <div className="w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center flex-shrink-0">
+                    <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
                       <Mountain className="h-6 w-6 text-accent" />
                     </div>
                     <div className="space-y-2">
-                      <h3 className="font-serif text-xl font-semibold">Distances</h3>
-                      <div className="text-sm text-secondary-foreground/80 space-y-1">
-                        <p><strong>Gaillac :</strong> 7 km (10 min)</p>
-                        <p><strong>Albi :</strong> 25 km (20 min)</p>
-                        <p><strong>Toulouse :</strong> 70 km (1h)</p>
-                        <p><strong>Aéroport Toulouse-Blagnac :</strong> 80 km (1h)</p>
+                      <h3 className="font-serif text-xl font-semibold text-foreground">Distances</h3>
+                      <div className="text-sm text-muted-foreground space-y-1">
+                        <p><strong className="text-foreground">Gaillac :</strong> 7 km (10 min)</p>
+                        <p><strong className="text-foreground">Albi :</strong> 25 km (20 min)</p>
+                        <p><strong className="text-foreground">Toulouse :</strong> 70 km (1h)</p>
+                        <p><strong className="text-foreground">Aéroport Toulouse-Blagnac :</strong> 80 km (1h)</p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div className="bg-muted/10 rounded-lg p-8 space-y-4">
-                <h3 className="font-serif text-xl font-semibold text-center">En voiture</h3>
-                <div className="text-sm text-secondary-foreground/80 space-y-2">
+              <div className="bg-background rounded-lg p-8 space-y-4 border border-border">
+                <h3 className="font-serif text-xl font-semibold text-center text-foreground">En voiture</h3>
+                <div className="text-sm text-muted-foreground space-y-2">
                   <p>
-                    <strong>Depuis Toulouse :</strong> A68 direction Albi, sortie Gaillac, puis D999 vers Fénols (environ 1h).
+                    <strong className="text-foreground">Depuis Toulouse :</strong> A68 direction Albi, sortie Gaillac, puis D999 vers Fénols (environ 1h).
                   </p>
                   <p>
-                    <strong>Depuis Albi :</strong> D999 direction Gaillac, traverser Lisle-sur-Tarn, puis Fénols (environ 20 min).
+                    <strong className="text-foreground">Depuis Albi :</strong> D999 direction Gaillac, traverser Lisle-sur-Tarn, puis Fénols (environ 20 min).
                   </p>
                   <p>
-                    <strong>Depuis Montauban :</strong> D999 direction Gaillac via Montauban-de-Luchon (environ 50 min).
+                    <strong className="text-foreground">Depuis Montauban :</strong> D999 direction Gaillac via Montauban-de-Luchon (environ 50 min).
                   </p>
                   <p className="pt-2 italic">
                     Coordonnées GPS et itinéraire précis communiqués lors de votre réservation.
@@ -464,7 +464,7 @@ export default function LaRegionPage() {
               </div>
 
               <div className="text-center pt-6">
-                <Button size="lg" variant="outline" className="border-secondary-foreground text-secondary-foreground hover:bg-secondary-foreground hover:text-secondary" asChild>
+                <Button size="lg" asChild>
                   <Link href="/contact">Nous contacter pour plus d'informations</Link>
                 </Button>
               </div>

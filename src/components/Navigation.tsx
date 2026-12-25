@@ -27,7 +27,15 @@ export function Navigation() {
               alt="Brin de Cocagne - Chambres d'hôtes de charme"
               width={64}
               height={64}
-              className="h-14 w-14 object-contain"
+              className="h-14 w-14 object-contain dark:hidden"
+              priority
+            />
+            <Image
+              src="/BrindeCocagne_Blanc_fondSans_carre.png"
+              alt="Brin de Cocagne - Chambres d'hôtes de charme"
+              width={64}
+              height={64}
+              className="h-14 w-14 object-contain hidden dark:block"
               priority
             />
           </Link>

@@ -1,6 +1,6 @@
 ---
 title: Optimisation next/image (Hero & Domaine)
-status: in_progress
+status: done
 priority: high
 type: chore
 tags: [seo, performance, images]
